@@ -1,0 +1,7 @@
+deepagents>=0.7.46
+langchain>=1.5.2
+langgraph>=1.2.25
+langgraph-checkpoint-sqlite>=3.0
+langchain-openai>=1.8.8
+pydantic>=2.9
+pytest>=8

@@ -1,0 +1,299 @@
+{
+  "TR-EWHA-2027": [
+    {
+      "predicate": "exam_type_not_in",
+      "args": {
+        "types": [
+          "written_exam"
+        ]
+      }
+    },
+    {
+      "predicate": "gpa_min",
+      "args": {
+        "min": 70,
+        "scale": "100"
+      }
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "성적증명서 1부",
+          "재학(수료)증명서 1부",
+          "편입학 원서 1부",
+          "자기소개서 1부"
+        ]
+      }
+    }
+  ],
+  "TR-KONKUK-2027": [
+    {
+      "predicate": "gpa_min",
+      "args": {
+        "min": 3.0,
+        "scale": "4.5"
+      }
+    },
+    {
+      "predicate": "english_test_min",
+      "args": {
+        "test": "TOEIC",
+        "min": 700
+      }
+    },
+    {
+      "predicate": "exam_type_not_in",
+      "args": {
+        "types": [
+          "document",
+          "interview"
+        ]
+      }
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "성적증명서",
+          "재학증명서",
+          "자기소개서",
+          "어학성적표"
+        ]
+      }
+    }
+  ],
+  "TR-SOGANG-2027": [
+    {
+      "predicate": "exam_type_not_in",
+      "args": {
+        "types": [
+          "english_only"
+        ]
+      }
+    },
+    {
+      "predicate": "english_test_min",
+      "args": {
+        "test": "TOEIC",
+        "min": 800
+      }
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "성적증명서",
+          "재학증명서",
+          "공인영어성적표"
+        ]
+      }
+    }
+  ],
+  "TR-DANKOOK-2027": [
+    {
+      "predicate": "gpa_min",
+      "args": {
+        "min": 3.0,
+        "scale": "4.5"
+      }
+    },
+    {
+      "predicate": "english_test_min",
+      "args": {
+        "test": "TOEIC",
+        "min": 750
+      }
+    },
+    {
+      "predicate": "english_test_min",
+      "args": {
+        "test": "TEPS",
+        "min": 300
+      }
+    },
+    {
+      "predicate": "exam_type_not_in",
+      "args": {
+        "types": [
+          "document",
+          "written_exam"
+        ]
+      }
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "성적증명서",
+          "재학증명서",
+          "어학성적표"
+        ]
+      }
+    }
+  ],
+  "HS-LH-2027": [
+    {
+      "predicate": "home_owned",
+      "args": {}
+    },
+    {
+      "predicate": "age_min",
+      "args": {
+        "min": 19
+      }
+    },
+    {
+      "predicate": "age_max",
+      "args": {
+        "max": 39
+      }
+    },
+    {
+      "predicate": "income_threshold_krw",
+      "args": {
+        "max_krw": 3864000
+      }
+    },
+    {
+      "predicate": "region_in",
+      "args": {
+        "allowed": [
+          "서울 강남권역",
+          "경기 남부권역"
+        ]
+      }
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "신청서",
+          "개인정보동의서",
+          "소득증빙서류",
+          "주민등록등본"
+        ]
+      }
+    }
+  ],
+  "HS-SH-2027": [
+    {
+      "predicate": "household_head",
+      "args": {
+        "require": true
+      }
+    },
+    {
+      "predicate": "age_min",
+      "args": {
+        "min": 19
+      }
+    },
+    {
+      "predicate": "age_max",
+      "args": {
+        "max": 39
+      }
+    },
+    {
+      "predicate": "income_bracket_max",
+      "args": {
+        "max_bracket": 5
+      }
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "신청서",
+          "주민등록등본",
+          "소득증빙서류"
+        ]
+      }
+    }
+  ],
+  "CT-DACON-2026": [
+    {
+      "predicate": "age_min",
+      "args": {
+        "min": 19
+      }
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "아이디어 기획서 5페이지 이내"
+        ]
+      }
+    }
+  ],
+  "CT-PUBLICDATA-2027": [
+    {
+      "predicate": "age_min",
+      "args": {
+        "min": 19
+      }
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "아이디어 기획서",
+          "데이터 활용 계획서",
+          "참가 서약서"
+        ]
+      }
+    }
+  ],
+  "CT-AI-VOUCHER-2027": [
+    {
+      "predicate": "age_min",
+      "args": {
+        "min": 19
+      }
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "사업계획서 10장",
+          "예산계획서"
+        ]
+      }
+    }
+  ],
+  "SC-YU-2027": [
+    {
+      "predicate": "gpa_min",
+      "args": {
+        "min": 3.5,
+        "scale": "4.5"
+      }
+    },
+    {
+      "predicate": "enrollment_in",
+      "args": {
+        "allowed": [
+          "재학"
+        ]
+      }
+    },
+    {
+      "predicate": "income_bracket_max",
+      "args": {
+        "max_bracket": 5
+      }
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "장학금 신청서",
+          "성적증명서",
+          "소득구분 확인서"
+        ]
+      }
+    }
+  ]
+}

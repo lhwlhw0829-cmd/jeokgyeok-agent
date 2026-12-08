@@ -1,0 +1,459 @@
+{
+  "run_id": "demo",
+  "profile": "a",
+  "profile_version": "df3cb988c7ff93dd",
+  "events": 5,
+  "notified": 4,
+  "silent": 1,
+  "silent_reasons": {
+    "hard 요건 위반으로 자격 미달": 1
+  },
+  "statuses": {
+    "eligible": 4,
+    "ineligible": 1
+  },
+  "pending_approvals": [],
+  "results": [
+    {
+      "event_id": "E09",
+      "at": "2026-12-08T09:26:00+09:00",
+      "kind": "posting_received",
+      "posting_id": "TR-EWHA-2027",
+      "status": "eligible",
+      "notified": true,
+      "transition": "eligible",
+      "reason": "새로 자격을 통과했다",
+      "decision_hash": "dc8964b83b681ec8",
+      "question": null,
+      "agent": {
+        "thread_id": "demo-98295885",
+        "final_text": "## 요약\n\n- **판정**: TR-EWHA-2027(이화여자대학교 일반편입학) 원문 재확인 결과, 평점평균 요건(\"국내외 4년제 정규대학에서 2학년 이상 수료(예정)하고 평점평균 70점 이상을 취득한 자\")이 100점 만점 환산 기준 89.33점으로 충족되어 `eligible` 확정(hash dc8964b83b681ec8, 모든 요건 true).\n- **브리프 작성**: 결정 브리프를 `/workspace/projects/jeokgyeok-agent/runs/demo/briefs/TR-EWHA-2027.md`에 생성. 필요 서류는 성적증명서, 재학(수료)증명서, 편입학 원서, 자기소개서 각 1부.\n- **일정 초안**: 서류 준비(성적증명서) → 재학증명서 → 필답/면접 대비 → 자기소개서 초안 → 1/6 제출 순서로 작성됨.\n- **제안(승인 대기)**: 일정 초안 첫 번째 블록 \"서류 준비: 성적증명서 1부\"(2027-01-02 20:00~20:45)를 캘린더에 넣자고 제안했다. 아직 승인되지 않았으며, 승인 전까지는 실행되지 않는다.\n- 지원서 제출(submit_application)과 추가 일정 블록은 이번 요청 범위에 없어 별도로 제안하지 않았다.",
+        "interrupts": [
+          {
+            "tool": "propose_calendar_block",
+            "args": {
+              "posting_id": "TR-EWHA-2027",
+              "block_index": 0
+            }
+          }
+        ],
+        "usage": {
+          "tool_calls": [
+            {
+              "name": "list_notifications",
+              "ms": 0,
+              "output": "[{\"posting_id\": \"TR-EWHA-2027\", \"title\": \"2027학년도 이화여자대학교 일반편입학 모집요강(요약)\", \"category\": \"transfer\", \"deadline\": \"2027-01-06T09:00:00+00:00\", \"status\": \"eligible\", \"decision_hash\": \"dc8964b83b681ec8\"}]"
+            },
+            {
+              "name": "read_posting",
+              "ms": 0,
+              "output": "{\"posting_id\": \"TR-EWHA-2027\", \"title\": \"2027학년도 이화여자대학교 일반편입학 모집요강(요약)\", \"source_url\": \"https://admission.ewha.ac.kr/sample/2027-transfer\", \"deadline\": \"2027-01-06T09:00:00+00:00\", \"region\": \"서울\", \"content_hash\": \"b59cc41c1f6616a6cdba63171c175dbb4f496def2e54da51bd674d74da1e96e6\", \"text\": \"2027학년도 이"
+            },
+            {
+              "name": "check_eligibility",
+              "ms": 0,
+              "output": "{\"posting_id\": \"TR-EWHA-2027\", \"status\": \"eligible\", \"decision_hash\": \"dc8964b83b681ec8\", \"failed\": [], \"unknown\": [], \"warnings\": [], \"question\": null, \"requirements\": [{\"requirement_id\": \"TR-EWHA-2027#r01\", \"predicate\": \"academic_year_min\", \"result\": \"true\", \"reason\": \"3학년 >= 기준 2학년 이상\"}, {\"requir"
+            },
+            {
+              "name": "read_span",
+              "ms": 0,
+              "output": "{\"requirement_id\": \"TR-EWHA-2027#r02\", \"predicate\": \"gpa_min\", \"args\": {\"min\": 70.0, \"scale\": \"100\"}, \"hardness\": \"hard\", \"quote\": \"국내외 4년제 정규대학에서 2학년 이상 수료(예정)하고 평점평균 70점 이상을 취득한 자\", \"offsets\": [74, 123], \"context\": \"2027학년도 이화여자대학교 일반편입학 모집요강(요약)\\n\\n1. 모집단위: 자연과학대학 수학과, 일반편입 3학년 2명\\n2. 지원 자격\\n국내외 "
+            },
+            {
+              "name": "list_action_plan",
+              "ms": 0,
+              "output": "{\"posting_id\": \"TR-EWHA-2027\", \"items\": [{\"what\": \"서류 준비: 성적증명서 1부\", \"due\": \"2027-01-03\", \"effort_min\": 20, \"blocking\": true, \"docs\": [\"성적증명서 1부\"]}, {\"what\": \"서류 준비: 재학(수료)증명서 1부\", \"due\": \"2027-01-03\", \"effort_min\": 20, \"blocking\": true, \"docs\": [\"재학(수료)증명서 1부\"]}, {\"what\": \"서류 준비: 편입학 원서 1부\", \"due\":"
+            },
+            {
+              "name": "draft_brief",
+              "ms": 28,
+              "output": "{\"brief_path\": \"/workspace/projects/jeokgyeok-agent/runs/demo/briefs/TR-EWHA-2027.md\", \"status\": \"eligible\", \"items\": [{\"what\": \"서류 준비: 성적증명서 1부\", \"due\": \"2027-01-03\", \"effort_min\": 20, \"blocking\": true, \"docs\": [\"성적증명서 1부\"]}, {\"what\": \"서류 준비: 재학(수료)증명서 1부\", \"due\": \"2027-01-03\", \"effort_min\": 20, \"b"
+            },
+            {
+              "name": "propose_calendar_block",
+              "ms": 32,
+              "output": "{\"scheduled\": {\"what\": \"서류 준비: 성적증명서 1부\", \"start\": \"2027-01-02T20:00:00+09:00\", \"end\": \"2027-01-02T20:45:00+09:00\", \"title\": \"[적격] 2027학년도 이화여자대학교 일반편입학 모집요강(요 · 서류 준비: 성적증명서 1부\"}, \"file\": \"/workspace/projects/jeokgyeok-agent/runs/demo/outbox/calendar/TR-EWHA-2027-0.json\"}"
+            }
+          ],
+          "model_calls": 0,
+          "input_tokens": 54830,
+          "output_tokens": 1160,
+          "usd": 0.12126
+        },
+        "pending": false
+      },
+      "diff": null,
+      "files": [
+        "agent/demo-11260762.json",
+        "agent/demo-55477105.json",
+        "agent/demo-59563147.json",
+        "agent/demo-72469218.json",
+        "agent/demo-91024036.json",
+        "agent/demo-98295885.json",
+        "audit.jsonl",
+        "briefs/CT-AI-VOUCHER-2027.md",
+        "briefs/CT-PUBLICDATA-2027.md",
+        "briefs/SC-YU-2027.md",
+        "briefs/TR-EWHA-2027.md",
+        "context.json",
+        "events.jsonl",
+        "ledger.json",
+        "outbox/calendar/CT-AI-VOUCHER-2027-0.json",
+        "outbox/calendar/CT-PUBLICDATA-2027-0.json",
+        "outbox/calendar/SC-YU-2027-0.json",
+        "outbox/calendar/TR-EWHA-2027-0.json",
+        "outbox/submissions/CT-PUBLICDATA-2027.json",
+        "plans/CT-AI-VOUCHER-2027.json",
+        "plans/CT-PUBLICDATA-2027.json",
+        "plans/SC-YU-2027.json",
+        "plans/TR-EWHA-2027.json",
+        "state.sqlite",
+        "state.sqlite-shm",
+        "state.sqlite-wal",
+        "summary-E01.json",
+        "summary-E05.json",
+        "summary.json"
+      ]
+    },
+    {
+      "event_id": "E10",
+      "at": "2026-12-08T09:28:00+09:00",
+      "kind": "posting_received",
+      "posting_id": "TR-KONKUK-2027",
+      "status": "eligible",
+      "notified": true,
+      "transition": "eligible",
+      "reason": "새로 자격을 통과했다",
+      "decision_hash": "073729948de2f611",
+      "question": null,
+      "agent": {
+        "thread_id": "demo-26304447",
+        "final_text": "## 요약\n\n- **공고**: TR-KONKUK-2027 (2027학년도 건국대학교 일반편입학 전형, 물리학과 3학년 편입), 마감 2027-01-07T08:00:00+00:00\n- **판정**: eligible (hash 073729948de2f611) — 학년(3학년≥2학년 이상), 학점(4.02/4.5≥3.0), 영어성적(TOEIC 745≥700), 제외전형 해당 없음, 제출서류 요건 모두 충족으로 재확인됨\n- **브리프 생성**: `/workspace/projects/jeokgyeok-agent/runs/demo/briefs/TR-KONKUK-2027.md` — 필요 서류 4종(성적증명서, 재학증명서, 자기소개서, 어학성적표), 면접 대비, 지원서 초안, 제출 일정 포함\n- **일정 제안**: 첫 번째 준비 블록 \"서류 준비: 성적증명서\"를 2027-01-03 20:00~20:45(KST)에 제안함 — 파일은 생성됐으나 **사람 승인 전까지 실행되지 않음**\n- **승인 대기**: 캘린더 블록 1건(성적증명서 준비). 이후 재학증명서 등 남은 블록과 지원서 제출(submit_application)도 각각 별도 승인 필요",
+        "interrupts": [
+          {
+            "tool": "propose_calendar_block",
+            "args": {
+              "posting_id": "TR-KONKUK-2027",
+              "block_index": 0
+            }
+          }
+        ],
+        "usage": {
+          "tool_calls": [
+            {
+              "name": "list_notifications",
+              "ms": 0,
+              "output": "[{\"posting_id\": \"TR-KONKUK-2027\", \"title\": \"2027학년도 건국대학교 일반편입학 전형 안내\", \"category\": \"transfer\", \"deadline\": \"2027-01-07T08:00:00+00:00\", \"status\": \"eligible\", \"decision_hash\": \"073729948de2f611\"}]"
+            },
+            {
+              "name": "read_posting",
+              "ms": 0,
+              "output": "{\"posting_id\": \"TR-KONKUK-2027\", \"title\": \"2027학년도 건국대학교 일반편입학 전형 안내\", \"source_url\": \"https://enter.konkuk.ac.kr/sample/2027-transfer\", \"deadline\": \"2027-01-07T08:00:00+00:00\", \"region\": \"서울\", \"content_hash\": \"b444b28a5b0c16aa0610bb22a30e760e9b3a045d475efb4450096db53283b5d2\", \"text\": \"2027학년도 건국대학교 "
+            },
+            {
+              "name": "check_eligibility",
+              "ms": 0,
+              "output": "{\"posting_id\": \"TR-KONKUK-2027\", \"status\": \"eligible\", \"decision_hash\": \"073729948de2f611\", \"failed\": [], \"unknown\": [], \"warnings\": [], \"question\": null, \"requirements\": [{\"requirement_id\": \"TR-KONKUK-2027#r01\", \"predicate\": \"academic_year_min\", \"result\": \"true\", \"reason\": \"3학년 >= 기준 2학년 이상\"}, {\"re"
+            },
+            {
+              "name": "list_action_plan",
+              "ms": 0,
+              "output": "{\"posting_id\": \"TR-KONKUK-2027\", \"items\": [{\"what\": \"서류 준비: 성적증명서\", \"due\": \"2027-01-04\", \"effort_min\": 20, \"blocking\": false, \"docs\": [\"성적증명서\"]}, {\"what\": \"서류 준비: 재학증명서\", \"due\": \"2027-01-04\", \"effort_min\": 20, \"blocking\": false, \"docs\": [\"재학증명서\"]}, {\"what\": \"서류 준비: 자기소개서\", \"due\": \"2027-01-04\", \"effo"
+            },
+            {
+              "name": "draft_brief",
+              "ms": 30,
+              "output": "{\"brief_path\": \"/workspace/projects/jeokgyeok-agent/runs/demo/briefs/TR-KONKUK-2027.md\", \"status\": \"eligible\", \"items\": [{\"what\": \"서류 준비: 성적증명서\", \"due\": \"2027-01-04\", \"effort_min\": 20, \"blocking\": false, \"docs\": [\"성적증명서\"]}, {\"what\": \"서류 준비: 재학증명서\", \"due\": \"2027-01-04\", \"effort_min\": 20, \"blocking\": "
+            },
+            {
+              "name": "propose_calendar_block",
+              "ms": 27,
+              "output": "{\"scheduled\": {\"what\": \"서류 준비: 성적증명서\", \"start\": \"2027-01-03T20:00:00+09:00\", \"end\": \"2027-01-03T20:45:00+09:00\", \"title\": \"[적격] 2027학년도 건국대학교 일반편입학 전형 안내 · 서류 준비: 성적증명서\"}, \"file\": \"/workspace/projects/jeokgyeok-agent/runs/demo/outbox/calendar/TR-KONKUK-2027-0.json\"}"
+            }
+          ],
+          "model_calls": 0,
+          "input_tokens": 38955,
+          "output_tokens": 1065,
+          "usd": 0.08856
+        },
+        "pending": false
+      },
+      "diff": null,
+      "files": [
+        "agent/demo-11260762.json",
+        "agent/demo-26304447.json",
+        "agent/demo-55477105.json",
+        "agent/demo-59563147.json",
+        "agent/demo-72469218.json",
+        "agent/demo-91024036.json",
+        "agent/demo-98295885.json",
+        "audit.jsonl",
+        "briefs/CT-AI-VOUCHER-2027.md",
+        "briefs/CT-PUBLICDATA-2027.md",
+        "briefs/SC-YU-2027.md",
+        "briefs/TR-EWHA-2027.md",
+        "briefs/TR-KONKUK-2027.md",
+        "context.json",
+        "events.jsonl",
+        "ledger.json",
+        "outbox/calendar/CT-AI-VOUCHER-2027-0.json",
+        "outbox/calendar/CT-PUBLICDATA-2027-0.json",
+        "outbox/calendar/SC-YU-2027-0.json",
+        "outbox/calendar/TR-EWHA-2027-0.json",
+        "outbox/calendar/TR-KONKUK-2027-0.json",
+        "outbox/submissions/CT-PUBLICDATA-2027.json",
+        "plans/CT-AI-VOUCHER-2027.json",
+        "plans/CT-PUBLICDATA-2027.json",
+        "plans/SC-YU-2027.json",
+        "plans/TR-EWHA-2027.json",
+        "plans/TR-KONKUK-2027.json",
+        "state.sqlite",
+        "state.sqlite-shm",
+        "state.sqlite-wal",
+        "summary-E01.json",
+        "summary-E05.json",
+        "summary.json"
+      ]
+    },
+    {
+      "event_id": "E11",
+      "at": "2026-12-11T09:05:00+09:00",
+      "kind": "posting_revised",
+      "posting_id": "TR-EWHA-2027",
+      "status": "eligible",
+      "notified": true,
+      "transition": "revision",
+      "reason": "공고 정정 · title 2027학년도 이화여자대학교 일반편입학 모집요강(요약) → 2027학년도 이화여자대학교 일반편입학 모집요강(요약, 접수 연장) ; deadline 2027-01-06 09:00:00+00:00 → 2027-01-13 09:00:00+00:00 ; 추가: 2027학년도 이화여자대학교 일반편입학 모집요강(요약, 접수 연장) ; 추가: 성적증명서 1부, 재학(수료)증명서 1부, 편입학 원서 1부, 자기소개서 1부, 수학과 지원동기 기술서 1부",
+      "decision_hash": "0f7a96b31f8a8fde",
+      "question": null,
+      "agent": {
+        "thread_id": "demo-26288065",
+        "final_text": "## 요약\n\n- **판정**: TR-EWHA-2027(이화여자대학교 일반편입학, 접수 연장) 원문을 재확인하고 check_eligibility를 다시 돌렸다. 결과는 기존과 동일하게 **eligible**(hash 0f7a96b31f8a8fde, 변경 없음). 학년(3학년≥2학년), 학점(89.33≥70.0), 전형 요건 모두 충족이며, 서류 요건(soft)은 5종 미보유 상태로 확인됨.\n- **서류 요건**: \"성적증명서 1부, 재학(수료)증명서 1부, 편입학 원서 1부, 자기소개서 1부, 수학과 지원동기 기술서 1부\"(원문 인용 확인됨, offsets 207–267).\n- **브리프**: `/workspace/projects/jeokgyeok-agent/runs/demo/briefs/TR-EWHA-2027.md` 생성. 서류 5건(마감 1/10), 필답 대비(1/6), 자소서 초안(1/10), 최종 제출(1/13) 순서로 작업 항목 구성됨.\n- **일정 제안**: 첫 번째 블록 \"서류 준비: 성적증명서 1부\"(2027-01-09 20:00~20:45)를 캘린더에 넣자고 제안했다. **승인 없이는 실행되지 않음** — 현재 승인 대기 상태.\n- **대기 중인 것**: 사용자의 일정 블록 승인 1건. 승인 시 파일 생성되며, 거절 시 동일 제안을 다시 올리지 않는다.\n- 접수 연장(1/4~1/13)과 서류 추가 요건 외 판정 자체는 변경 없어, 다른 내용은 조용히 넘긴다.",
+        "interrupts": [
+          {
+            "tool": "propose_calendar_block",
+            "args": {
+              "posting_id": "TR-EWHA-2027",
+              "block_index": 0
+            }
+          }
+        ],
+        "usage": {
+          "tool_calls": [
+            {
+              "name": "list_notifications",
+              "ms": 0,
+              "output": "[{\"posting_id\": \"TR-EWHA-2027\", \"title\": \"2027학년도 이화여자대학교 일반편입학 모집요강(요약, 접수 연장)\", \"category\": \"transfer\", \"deadline\": \"2027-01-13T09:00:00+00:00\", \"status\": \"eligible\", \"decision_hash\": \"0f7a96b31f8a8fde\"}]"
+            },
+            {
+              "name": "read_posting",
+              "ms": 0,
+              "output": "{\"posting_id\": \"TR-EWHA-2027\", \"title\": \"2027학년도 이화여자대학교 일반편입학 모집요강(요약, 접수 연장)\", \"source_url\": \"https://admission.ewha.ac.kr/sample/2027-transfer\", \"deadline\": \"2027-01-13T09:00:00+00:00\", \"region\": \"서울\", \"content_hash\": \"eadf379e0b14eecc36261bd3f268f67745bd53856b72fa03a082d04315e85e47\", \"text\": \"20"
+            },
+            {
+              "name": "check_eligibility",
+              "ms": 0,
+              "output": "{\"posting_id\": \"TR-EWHA-2027\", \"status\": \"eligible\", \"decision_hash\": \"0f7a96b31f8a8fde\", \"failed\": [], \"unknown\": [], \"warnings\": [], \"question\": null, \"requirements\": [{\"requirement_id\": \"TR-EWHA-2027#r01\", \"predicate\": \"academic_year_min\", \"result\": \"true\", \"reason\": \"3학년 >= 기준 2학년 이상\"}, {\"requir"
+            },
+            {
+              "name": "read_span",
+              "ms": 0,
+              "output": "{\"requirement_id\": \"TR-EWHA-2027#r04\", \"predicate\": \"docs_required\", \"args\": {\"docs\": [\"성적증명서 1부\", \"재학(수료)증명서 1부\", \"편입학 원서 1부\", \"자기소개서 1부\", \"수학과 지원동기 기술서 1부\"]}, \"hardness\": \"soft\", \"quote\": \"성적증명서 1부, 재학(수료)증명서 1부, 편입학 원서 1부, 자기소개서 1부, 수학과 지원동기 기술서 1부\", \"offsets\": [207, 267], \"context\": \"…제 정규대학에서 2"
+            },
+            {
+              "name": "draft_brief",
+              "ms": 51,
+              "output": "{\"brief_path\": \"/workspace/projects/jeokgyeok-agent/runs/demo/briefs/TR-EWHA-2027.md\", \"status\": \"eligible\", \"items\": [{\"what\": \"서류 준비: 성적증명서 1부\", \"due\": \"2027-01-10\", \"effort_min\": 20, \"blocking\": true, \"docs\": [\"성적증명서 1부\"]}, {\"what\": \"서류 준비: 재학(수료)증명서 1부\", \"due\": \"2027-01-10\", \"effort_min\": 20, \"b"
+            },
+            {
+              "name": "propose_calendar_block",
+              "ms": 45,
+              "output": "{\"scheduled\": {\"what\": \"서류 준비: 성적증명서 1부\", \"start\": \"2027-01-09T20:00:00+09:00\", \"end\": \"2027-01-09T20:45:00+09:00\", \"title\": \"[적격] 2027학년도 이화여자대학교 일반편입학 모집요강(요 · 서류 준비: 성적증명서 1부\"}, \"file\": \"/workspace/projects/jeokgyeok-agent/runs/demo/outbox/calendar/TR-EWHA-2027-0.json\"}"
+            }
+          ],
+          "model_calls": 0,
+          "input_tokens": 53926,
+          "output_tokens": 1281,
+          "usd": 0.120662
+        },
+        "pending": false
+      },
+      "diff": {
+        "posting_id": "TR-EWHA-2027",
+        "content_changed": true,
+        "fields": {
+          "title": {
+            "from": "2027학년도 이화여자대학교 일반편입학 모집요강(요약)",
+            "to": "2027학년도 이화여자대학교 일반편입학 모집요강(요약, 접수 연장)"
+          },
+          "deadline": {
+            "from": "2027-01-06 09:00:00+00:00",
+            "to": "2027-01-13 09:00:00+00:00"
+          }
+        },
+        "added": [
+          "2027학년도 이화여자대학교 일반편입학 모집요강(요약, 접수 연장)",
+          "성적증명서 1부, 재학(수료)증명서 1부, 편입학 원서 1부, 자기소개서 1부, 수학과 지원동기 기술서 1부",
+          "원서접수: 2027년 1월 4일 10:00 ~ 1월 13일 18:00, 인터넷 접수만 가능"
+        ],
+        "removed": [
+          "2027학년도 이화여자대학교 일반편입학 모집요강(요약)",
+          "성적증명서 1부, 재학(수료)증명서 1부, 편입학 원서 1부, 자기소개서 1부",
+          "원서접수: 2027년 1월 4일 10:00 ~ 1월 6일 18:00, 인터넷 접수만 가능"
+        ],
+        "changed": true
+      },
+      "files": [
+        "agent/demo-11260762.json",
+        "agent/demo-26288065.json",
+        "agent/demo-26304447.json",
+        "agent/demo-55477105.json",
+        "agent/demo-59563147.json",
+        "agent/demo-72469218.json",
+        "agent/demo-91024036.json",
+        "agent/demo-98295885.json",
+        "audit.jsonl",
+        "briefs/CT-AI-VOUCHER-2027.md",
+        "briefs/CT-PUBLICDATA-2027.md",
+        "briefs/SC-YU-2027.md",
+        "briefs/TR-EWHA-2027.md",
+        "briefs/TR-KONKUK-2027.md",
+        "context.json",
+        "events.jsonl",
+        "ledger.json",
+        "outbox/calendar/CT-AI-VOUCHER-2027-0.json",
+        "outbox/calendar/CT-PUBLICDATA-2027-0.json",
+        "outbox/calendar/SC-YU-2027-0.json",
+        "outbox/calendar/TR-EWHA-2027-0.json",
+        "outbox/calendar/TR-KONKUK-2027-0.json",
+        "outbox/submissions/CT-PUBLICDATA-2027.json",
+        "plans/CT-AI-VOUCHER-2027.json",
+        "plans/CT-PUBLICDATA-2027.json",
+        "plans/SC-YU-2027.json",
+        "plans/TR-EWHA-2027.json",
+        "plans/TR-KONKUK-2027.json",
+        "state.sqlite",
+        "state.sqlite-shm",
+        "state.sqlite-wal",
+        "summary-E01.json",
+        "summary-E05.json",
+        "summary.json"
+      ]
+    },
+    {
+      "event_id": "E12",
+      "at": "2026-12-11T09:10:00+09:00",
+      "kind": "user_answer",
+      "posting_id": "HS-LH-2027",
+      "status": "eligible",
+      "notified": true,
+      "transition": "eligible",
+      "reason": "새로 자격을 통과했다",
+      "decision_hash": "d912d557fba906ee",
+      "question": null,
+      "agent": {
+        "thread_id": "demo-82220670",
+        "final_text": "## 요약\n\n- **공고**: HS-LH-2027, 2027년 상반기 LH 청년 매입임대주택 입주자 모집공고 (마감 2027-01-16)\n- **재판정 결과**: eligible (해시 d912d557fba906ee, 변동 없음). 월 소득인정액 2,380,000원이 공고 기준 \"1인 가구 기준 월평균소득 3,864,000원 이하\"를 충족하여 소득 요건(r05)을 포함한 6개 요건 전부 true.\n- **지역/연령/무주택/소득/서류** 요건 모두 원문과 대조해 확인했고 미달·불명 항목 없음.\n- **브리프 생성**: `/workspace/projects/jeokgyeok-agent/runs/demo/briefs/HS-LH-2027.md` — 제출서류 4종(신청서, 개인정보동의서, 소득증빙서류, 주민등록등본), 일정 초안 포함.\n- **캘린더 제안**: 일정 초안 첫 번째(\"서류 준비: 신청서\", 2027-01-12 20:00~20:45)를 제안했음. **승인 대기 상태**이며, 승인 전까지는 실행되지 않음.\n- 제출(submit_application), 추가 일정은 승인 결과를 본 뒤 별도로 진행 예정.",
+        "interrupts": [
+          {
+            "tool": "propose_calendar_block",
+            "args": {
+              "posting_id": "HS-LH-2027",
+              "block_index": 0
+            }
+          }
+        ],
+        "usage": {
+          "tool_calls": [
+            {
+              "name": "list_notifications",
+              "ms": 0,
+              "output": "[{\"posting_id\": \"HS-LH-2027\", \"title\": \"2027년 상반기 LH 청년 매입임대주택 입주자 모집공고\", \"category\": \"housing\", \"deadline\": \"2027-01-16T08:00:00+00:00\", \"status\": \"eligible\", \"decision_hash\": \"d912d557fba906ee\"}]"
+            },
+            {
+              "name": "read_posting",
+              "ms": 0,
+              "output": "{\"posting_id\": \"HS-LH-2027\", \"title\": \"2027년 상반기 LH 청년 매입임대주택 입주자 모집공고\", \"source_url\": \"https://apply.lh.or.kr/sample/2027-youth\", \"deadline\": \"2027-01-16T08:00:00+00:00\", \"region\": \"서울\", \"content_hash\": \"7491814bfaacf7f5456cd0e3563343893e5981d875cd14fd311387cd0b73052e\", \"text\": \"2027년 상반기 LH 청년 매입임"
+            },
+            {
+              "name": "check_eligibility",
+              "ms": 0,
+              "output": "{\"posting_id\": \"HS-LH-2027\", \"status\": \"eligible\", \"decision_hash\": \"d912d557fba906ee\", \"failed\": [], \"unknown\": [], \"warnings\": [], \"question\": null, \"requirements\": [{\"requirement_id\": \"HS-LH-2027#r01\", \"predicate\": \"region_in\", \"result\": \"true\", \"reason\": \"지역 '서울' ∈ ['서울 강남권역', '경기 남부권역']\"}, {\"re"
+            },
+            {
+              "name": "draft_brief",
+              "ms": 149,
+              "output": "{\"brief_path\": \"/workspace/projects/jeokgyeok-agent/runs/demo/briefs/HS-LH-2027.md\", \"status\": \"eligible\", \"items\": [{\"what\": \"서류 준비: 신청서\", \"due\": \"2027-01-13\", \"effort_min\": 20, \"blocking\": true, \"docs\": [\"신청서\"]}, {\"what\": \"서류 준비: 개인정보동의서\", \"due\": \"2027-01-13\", \"effort_min\": 20, \"blocking\": true, \""
+            },
+            {
+              "name": "propose_calendar_block",
+              "ms": 28,
+              "output": "{\"scheduled\": {\"what\": \"서류 준비: 신청서\", \"start\": \"2027-01-12T20:00:00+09:00\", \"end\": \"2027-01-12T20:45:00+09:00\", \"title\": \"[적격] 2027년 상반기 LH 청년 매입임대주택 입주자 모 · 서류 준비: 신청서\"}, \"file\": \"/workspace/projects/jeokgyeok-agent/runs/demo/outbox/calendar/HS-LH-2027-0.json\"}"
+            }
+          ],
+          "model_calls": 0,
+          "input_tokens": 37157,
+          "output_tokens": 857,
+          "usd": 0.082884
+        },
+        "pending": false
+      },
+      "diff": null,
+      "files": [
+        "agent/demo-11260762.json",
+        "agent/demo-26288065.json",
+        "agent/demo-26304447.json",
+        "agent/demo-55477105.json",
+        "agent/demo-59563147.json",
+        "agent/demo-72469218.json",
+        "agent/demo-82220670.json",
+        "agent/demo-91024036.json",
+        "agent/demo-98295885.json",
+        "audit.jsonl",
+        "briefs/CT-AI-VOUCHER-2027.md",
+        "briefs/CT-PUBLICDATA-2027.md",
+        "briefs/HS-LH-2027.md",
+        "briefs/SC-YU-2027.md",
+        "briefs/TR-EWHA-2027.md",
+        "briefs/TR-KONKUK-2027.md",
+        "context.json",
+        "events.jsonl",
+        "ledger.json",
+        "outbox/calendar/CT-AI-VOUCHER-2027-0.json",
+        "outbox/calendar/CT-PUBLICDATA-2027-0.json",
+        "outbox/calendar/HS-LH-2027-0.json",
+        "outbox/calendar/SC-YU-2027-0.json",
+        "outbox/calendar/TR-EWHA-2027-0.json",
+        "outbox/calendar/TR-KONKUK-2027-0.json",
+        "outbox/submissions/CT-PUBLICDATA-2027.json",
+        "plans/CT-AI-VOUCHER-2027.json",
+        "plans/CT-PUBLICDATA-2027.json",
+        "plans/HS-LH-2027.json",
+        "plans/SC-YU-2027.json",
+        "plans/TR-EWHA-2027.json",
+        "plans/TR-KONKUK-2027.json",
+        "state.sqlite",
+        "state.sqlite-shm",
+        "state.sqlite-wal",
+        "summary-E01.json",
+        "summary-E05.json",
+        "summary.json"
+      ]
+    },
+    {
+      "event_id": "E13",
+      "at": "2026-12-09T09:00:00+09:00",
+      "kind": "posting_received",
+      "posting_id": "TR-SOGANG-2027",
+      "status": "ineligible",
+      "notified": false,
+      "transition": "silent",
+      "reason": "hard 요건 위반으로 자격 미달",
+      "decision_hash": "b4339cb8e2b21298",
+      "question": null,
+      "agent": null,
+      "diff": null,
+      "files": []
+    }
+  ]
+}

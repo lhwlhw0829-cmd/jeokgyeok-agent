@@ -1,0 +1,79 @@
+{
+  "posting_id": "TR-DANKOOK-2027",
+  "content_hash": "8f6d938a169c1f9f9fd72121e64f25bce481258738dc9fc22f1e527c4513f37d",
+  "model": "claude-sonnet-5",
+  "extractor_version": "extract-v1",
+  "created_at": "2026-12-08T00:11:23.137517+00:00",
+  "candidates": [
+    {
+      "predicate": "academic_year_min",
+      "args": {
+        "min": 2
+      },
+      "hardness": "hard",
+      "quote": "4년제 대학에서 2학년 이상 수료한 자로서 평점평균 3.0/4.5 이상",
+      "note": ""
+    },
+    {
+      "predicate": "gpa_min",
+      "args": {
+        "min": 3.0,
+        "scale": 4.5
+      },
+      "hardness": "hard",
+      "quote": "4년제 대학에서 2학년 이상 수료한 자로서 평점평균 3.0/4.5 이상",
+      "note": ""
+    },
+    {
+      "predicate": "english_test_min",
+      "args": {
+        "test": "TOEIC",
+        "min": 750
+      },
+      "hardness": "hard",
+      "quote": "TOEIC 750점 이상 또는 TEPS 300점 이상",
+      "note": ""
+    },
+    {
+      "predicate": "english_test_min",
+      "args": {
+        "test": "TEPS",
+        "min": 300
+      },
+      "hardness": "hard",
+      "quote": "TOEIC 750점 이상 또는 TEPS 300점 이상",
+      "note": ""
+    },
+    {
+      "predicate": "exam_type_not_in",
+      "args": {
+        "types": [
+          "document",
+          "written_exam"
+        ]
+      },
+      "hardness": "hard",
+      "quote": "서류 60%, 전공필기 40%",
+      "note": ""
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "성적증명서",
+          "재학증명서",
+          "어학성적표"
+        ]
+      },
+      "hardness": "hard",
+      "quote": "성적증명서, 재학증명서, 어학성적표",
+      "note": ""
+    }
+  ],
+  "schema_errors": [],
+  "usage": {
+    "input_tokens": 2061,
+    "output_tokens": 818,
+    "usd": 0.012302
+  }
+}

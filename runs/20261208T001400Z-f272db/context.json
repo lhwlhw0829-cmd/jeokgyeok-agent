@@ -1,0 +1,15 @@
+{
+  "run_id": "20261208T001400Z-f272db",
+  "now": "2026-12-09T09:00:00+09:00",
+  "profile_path": "/workspace/projects/jeokgyeok-agent/data/profile/a.json",
+  "postings_dir": "/workspace/projects/jeokgyeok-agent/data/postings",
+  "revision_files": [
+    "/workspace/projects/jeokgyeok-agent/data/revisions/CT-PUBLICDATA-2027.json"
+  ],
+  "ledger_path": "/workspace/projects/jeokgyeok-agent/runs/20261208T001400Z-f272db/ledger.json",
+  "commute": {
+    "서울": 55,
+    "경기": 25,
+    "온라인": 0
+  }
+}

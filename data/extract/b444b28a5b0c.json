@@ -1,0 +1,70 @@
+{
+  "posting_id": "TR-KONKUK-2027",
+  "content_hash": "b444b28a5b0c16aa0610bb22a30e760e9b3a045d475efb4450096db53283b5d2",
+  "model": "claude-sonnet-5",
+  "extractor_version": "extract-v1",
+  "created_at": "2026-12-08T00:11:36.616671+00:00",
+  "candidates": [
+    {
+      "predicate": "academic_year_min",
+      "args": {
+        "min": 2
+      },
+      "hardness": "hard",
+      "quote": "4년제 대학에서 2학년 이상 수료한 자로서 평점평균 3.0/4.5 이상인 자",
+      "note": ""
+    },
+    {
+      "predicate": "gpa_min",
+      "args": {
+        "min": 3.0,
+        "scale": 4.5
+      },
+      "hardness": "hard",
+      "quote": "4년제 대학에서 2학년 이상 수료한 자로서 평점평균 3.0/4.5 이상인 자",
+      "note": ""
+    },
+    {
+      "predicate": "english_test_min",
+      "args": {
+        "test": "TOEIC",
+        "min": 700
+      },
+      "hardness": "hard",
+      "quote": "공인영어성적 TOEIC 700점 이상, 2025년 1월 1일 이후 취득한 성적에 한함",
+      "note": ""
+    },
+    {
+      "predicate": "exam_type_not_in",
+      "args": {
+        "types": [
+          "document",
+          "interview"
+        ]
+      },
+      "hardness": "hard",
+      "quote": "전형 방법: 1단계 서류평가 100%, 2단계 면접 20%",
+      "note": ""
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "성적증명서",
+          "재학증명서",
+          "자기소개서",
+          "어학성적표"
+        ]
+      },
+      "hardness": "hard",
+      "quote": "제출서류: 성적증명서, 재학증명서, 자기소개서, 어학성적표",
+      "note": ""
+    }
+  ],
+  "schema_errors": [],
+  "usage": {
+    "input_tokens": 2108,
+    "output_tokens": 651,
+    "usd": 0.010726
+  }
+}

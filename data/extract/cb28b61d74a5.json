@@ -1,0 +1,38 @@
+{
+  "posting_id": "CT-PUBLICDATA-2027",
+  "content_hash": "cb28b61d74a5e75c8f7da742998e4b4af20ff0b1f20965cfb9f9a489fc93f39c",
+  "model": "claude-sonnet-5",
+  "extractor_version": "extract-v1",
+  "created_at": "2026-12-08T00:28:33.688547+00:00",
+  "candidates": [
+    {
+      "predicate": "age_min",
+      "args": {
+        "min": 19
+      },
+      "hardness": "hard",
+      "quote": "참가 자격: 만 19세 이상 대한민국 국민, 개인 또는 3인 이하 팀",
+      "note": ""
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "아이디어 기획서",
+          "데이터 활용 계획서",
+          "참가 서약서",
+          "AI 활용 기술설명서"
+        ]
+      },
+      "hardness": "hard",
+      "quote": "제출물: 아이디어 기획서 A4 5장 이내, 데이터 활용 계획서, 참가 서약서, AI 활용 기술설명서 1부",
+      "note": ""
+    }
+  ],
+  "schema_errors": [],
+  "usage": {
+    "input_tokens": 2111,
+    "output_tokens": 527,
+    "usd": 0.009492
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "thread_id": "demo-55477105",
+  "message": "[E03] TOEIC 750 요건 미달 → ineligible, 알림 없음\n공고: TR-DANKOOK-2027 · 2027학년도 단국대학교 일반편입학 모집요강(죽전)\n마감: 2027-01-09T09:00:00+00:00\n현재 판정: undetermined (hash ff3e4d9319039a8b)\n이 건은 판정 보류다. 원문 인용과 요건을 확인하고, 판정을 바꾸려면 필요한 값 하나를 질문으로 정리해라. 브리프나 일정은 만들지 않는다.",
+  "final_text": "## 요약\n\n- 공고: TR-DANKOOK-2027 (2027학년도 단국대학교 일반편입학 모집요강, 죽전)\n- 판정 결과: undetermined (hash ff3e4d9319039a8b). 학년·학점·전형·서류 요건(r01, r02, r05, r06)은 모두 충족(true)으로 확인됨.\n- 보류 사유: 어학 요건 \"TOEIC 750점 이상 또는 TEPS 300점 이상\"(원문 인용) 중 보유 점수는 TOEIC 745점으로 기준에 미달하고, TEPS 점수는 보유하지 않아 다른 경로로도 판정할 수 없음.\n- 브리프와 일정 제안은 만들지 않음 (원칙에 따라 undetermined 상태에서는 작성하지 않음).\n- 승인 대기 사항 없음.\n\n**판정을 바꾸기 위해 필요한 값 1가지**: TEPS 점수(300점 이상 여부)를 보유하고 있는지, 보유하고 있다면 그 점수가 얼마인지 알려주시기 바랍니다. (TOEIC 745점은 750점 기준에 미달이 확정적이므로, TEPS 점수로만 충족 가능 여부를 다시 판정할 수 있음.)",
+  "interrupts": [],
+  "usage": {
+    "tool_calls": [
+      {
+        "name": "list_notifications",
+        "ms": 0,
+        "output": "[{\"posting_id\": \"TR-DANKOOK-2027\", \"title\": \"2027학년도 단국대학교 일반편입학 모집요강(죽전)\", \"category\": \"transfer\", \"deadline\": \"2027-01-09T09:00:00+00:00\", \"status\": \"undetermined\", \"decision_hash\": \"ff3e4d9319039a8b\"}]"
+      },
+      {
+        "name": "read_posting",
+        "ms": 0,
+        "output": "{\"posting_id\": \"TR-DANKOOK-2027\", \"title\": \"2027학년도 단국대학교 일반편입학 모집요강(죽전)\", \"source_url\": \"https://ipsi.dankook.ac.kr/sample/2027-transfer\", \"deadline\": \"2027-01-09T09:00:00+00:00\", \"region\": \"경기\", \"content_hash\": \"8f6d938a169c1f9f9fd72121e64f25bce481258738dc9fc22f1e527c4513f37d\", \"text\": \"2027학년도 단국"
+      },
+      {
+        "name": "check_eligibility",
+        "ms": 0,
+        "output": "{\"posting_id\": \"TR-DANKOOK-2027\", \"status\": \"undetermined\", \"decision_hash\": \"ff3e4d9319039a8b\", \"failed\": [], \"unknown\": [{\"requirement_id\": \"TR-DANKOOK-2027#r03\", \"predicate\": \"english_test_min\", \"missing\": \"선택지 중 확인되지 않은 항목이 있다: TOEIC 745점 < 기준 750.0점 / TEPS 점수가 없다(보유: TOEIC 745). 시험 간 환산표가 공고에 없"
+      },
+      {
+        "name": "read_span",
+        "ms": 0,
+        "output": "{\"requirement_id\": \"TR-DANKOOK-2027#r03\", \"predicate\": \"english_test_min\", \"args\": {\"test\": \"TOEIC\", \"min\": 750.0}, \"hardness\": \"hard\", \"quote\": \"TOEIC 750점 이상 또는 TEPS 300점 이상\", \"offsets\": [115, 144], \"context\": \"2027학년도 단국대학교 일반편입학 모집요강(죽전)\\n\\n1. 모집단위: 통계데이터사이언스학과 3학년\\n2. 지원 자격: 4년제 대학에서 2학년 이상 수료한"
+      }
+    ],
+    "model_calls": 0,
+    "input_tokens": 29002,
+    "output_tokens": 749,
+    "usd": 0.065494
+  },
+  "pending": false
+}

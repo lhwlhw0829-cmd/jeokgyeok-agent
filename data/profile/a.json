@@ -1,0 +1,148 @@
+{
+  "user_id": "user-A",
+  "label": "편입 목표(기준)",
+  "goals": [
+    "편입",
+    "AI 개발 경력"
+  ],
+  "preferences": [
+    "홍보·마케팅 활동 제외",
+    "영어 100% 전형 제외"
+  ],
+  "constraints": [
+    {
+      "key": "age",
+      "value": 22,
+      "unit": "만 나이",
+      "source": "생년월일",
+      "confidence": 1.0
+    },
+    {
+      "key": "birth_date",
+      "value": "2004-08-29",
+      "source": "프로필",
+      "confidence": 1.0
+    },
+    {
+      "key": "enrollment",
+      "value": "재학",
+      "source": "재학증명서",
+      "confidence": 1.0
+    },
+    {
+      "key": "academic_year",
+      "value": 3,
+      "source": "학적부",
+      "confidence": 1.0
+    },
+    {
+      "key": "gpa",
+      "value": {
+        "value": 4.02,
+        "scale": "4.5"
+      },
+      "source": "성적증명서",
+      "confidence": 1.0
+    },
+    {
+      "key": "credits_earned",
+      "value": 68,
+      "source": "성적증명서",
+      "confidence": 1.0
+    },
+    {
+      "key": "english_tests",
+      "value": {
+        "TOEIC": 745
+      },
+      "source": "어학성적표",
+      "confidence": 1.0
+    },
+    {
+      "key": "income_bracket",
+      "value": 4,
+      "source": "소득구분 통지",
+      "confidence": 1.0
+    },
+    {
+      "key": "degree_level",
+      "value": "학사",
+      "source": "재학증명서",
+      "confidence": 1.0
+    },
+    {
+      "key": "major",
+      "value": "빅데이터전공(AI학부)",
+      "source": "학적부",
+      "confidence": 1.0
+    },
+    {
+      "key": "nationality",
+      "value": "대한민국",
+      "source": "프로필",
+      "confidence": 1.0
+    },
+    {
+      "key": "home_owned",
+      "value": false,
+      "source": "사용자 진술",
+      "confidence": 1.0
+    },
+    {
+      "key": "is_household_head",
+      "value": false,
+      "source": "주민등록등본",
+      "confidence": 1.0
+    },
+    {
+      "key": "documents_ready",
+      "value": [
+        "성적증명서",
+        "재학증명서",
+        "주민등록등본"
+      ],
+      "source": "사용자 확인",
+      "confidence": 1.0
+    },
+    {
+      "key": "excluded_exam_types",
+      "source": "사용자 진술",
+      "confidence": 1.0,
+      "value": [
+        "english_only"
+      ]
+    },
+    {
+      "key": "region_pref",
+      "source": "사용자 진술",
+      "confidence": 1.0,
+      "value": [
+        "서울",
+        "경기"
+      ]
+    }
+  ],
+  "schedule": [
+    {
+      "id": "work-mon-am",
+      "start": "2026-12-14T09:00:00+09:00",
+      "end": "2026-12-14T13:00:00+09:00",
+      "kind": "work",
+      "fixed": true
+    },
+    {
+      "id": "class-mon-pm",
+      "start": "2026-12-14T15:00:00+09:00",
+      "end": "2026-12-14T18:00:00+09:00",
+      "kind": "class",
+      "fixed": true
+    },
+    {
+      "id": "exam-ewha",
+      "start": "2027-01-16T10:00:00+09:00",
+      "end": "2027-01-16T11:30:00+09:00",
+      "kind": "exam",
+      "fixed": true
+    }
+  ]
+}

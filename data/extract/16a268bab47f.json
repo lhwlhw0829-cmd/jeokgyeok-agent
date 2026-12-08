@@ -1,0 +1,24 @@
+{
+  "posting_id": "CT-DACON-2026",
+  "content_hash": "16a268bab47f67e3e60ccf88db7de1d001b92b22349373351134061e88793c88",
+  "model": "claude-sonnet-5",
+  "extractor_version": "extract-v1",
+  "created_at": "2026-12-08T00:10:38.717809+00:00",
+  "candidates": [
+    {
+      "predicate": "age_min",
+      "args": {
+        "min": 19
+      },
+      "hardness": "hard",
+      "quote": "참가 자격: 만 19세 이상 개인 또는 4인 이하 팀",
+      "note": ""
+    }
+  ],
+  "schema_errors": [],
+  "usage": {
+    "input_tokens": 2006,
+    "output_tokens": 83,
+    "usd": 0.004842
+  }
+}

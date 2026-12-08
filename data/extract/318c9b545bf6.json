@@ -1,0 +1,82 @@
+{
+  "posting_id": "HS-SH-2027",
+  "content_hash": "318c9b545bf64f3dfb85dec2b8a2ca894fbc7d735ff015bbbd6c3f0c803de0e9",
+  "model": "claude-sonnet-5",
+  "extractor_version": "extract-v1",
+  "created_at": "2026-12-08T00:11:10.869286+00:00",
+  "candidates": [
+    {
+      "predicate": "home_owned",
+      "args": {},
+      "hardness": "hard",
+      "quote": "신청 자격: 무주택 세대주, 만 19세 이상 39세 이하, 소득 5구간 이하",
+      "note": ""
+    },
+    {
+      "predicate": "household_head",
+      "args": {
+        "require": true
+      },
+      "hardness": "hard",
+      "quote": "신청 자격: 무주택 세대주, 만 19세 이상 39세 이하, 소득 5구간 이하",
+      "note": ""
+    },
+    {
+      "predicate": "age_min",
+      "args": {
+        "min": 19
+      },
+      "hardness": "hard",
+      "quote": "신청 자격: 무주택 세대주, 만 19세 이상 39세 이하, 소득 5구간 이하",
+      "note": ""
+    },
+    {
+      "predicate": "age_max",
+      "args": {
+        "max": 39
+      },
+      "hardness": "hard",
+      "quote": "신청 자격: 무주택 세대주, 만 19세 이상 39세 이하, 소득 5구간 이하",
+      "note": ""
+    },
+    {
+      "predicate": "income_bracket_max",
+      "args": {
+        "max_bracket": 5
+      },
+      "hardness": "hard",
+      "quote": "신청 자격: 무주택 세대주, 만 19세 이상 39세 이하, 소득 5구간 이하",
+      "note": ""
+    },
+    {
+      "predicate": "region_in",
+      "args": {
+        "allowed": [
+          "서울 동작구 사당동 일대"
+        ]
+      },
+      "hardness": "hard",
+      "quote": "위치: 서울 동작구 사당동 일대",
+      "note": ""
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "신청서",
+          "주민등록등본",
+          "소득증빙서류"
+        ]
+      },
+      "hardness": "hard",
+      "quote": "제출서류: 신청서, 주민등록등본, 소득증빙서류",
+      "note": ""
+    }
+  ],
+  "schema_errors": [],
+  "usage": {
+    "input_tokens": 2064,
+    "output_tokens": 2101,
+    "usd": 0.025138
+  }
+}

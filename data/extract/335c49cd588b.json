@@ -1,0 +1,36 @@
+{
+  "posting_id": "CT-AI-VOUCHER-2027",
+  "content_hash": "335c49cd588beab1afc9b697009dfd758b6874f7cb09f277bac10f41aa5ca17d",
+  "model": "claude-sonnet-5",
+  "extractor_version": "extract-v1",
+  "created_at": "2026-12-08T00:10:36.780514+00:00",
+  "candidates": [
+    {
+      "predicate": "age_min",
+      "args": {
+        "min": 19
+      },
+      "hardness": "hard",
+      "quote": "참가 자격: 만 19세 이상 개인 또는 5인 이하 팀",
+      "note": ""
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "사업계획서 10장",
+          "예산계획서"
+        ]
+      },
+      "hardness": "hard",
+      "quote": "제출물: 사업계획서 10장, 예산계획서",
+      "note": ""
+    }
+  ],
+  "schema_errors": [],
+  "usage": {
+    "input_tokens": 2001,
+    "output_tokens": 179,
+    "usd": 0.005792
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "posting_id": "TR-EWHA-2027",
+  "content_hash": "eadf379e0b14eecc36261bd3f268f67745bd53856b72fa03a082d04315e85e47",
+  "model": "claude-sonnet-5",
+  "extractor_version": "extract-v1",
+  "created_at": "2026-12-08T00:28:28.395544+00:00",
+  "candidates": [
+    {
+      "predicate": "academic_year_min",
+      "args": {
+        "min": 2
+      },
+      "hardness": "hard",
+      "quote": "국내외 4년제 정규대학에서 2학년 이상 수료(예정)하고 평점평균 70점 이상을 취득한 자",
+      "note": ""
+    },
+    {
+      "predicate": "gpa_min",
+      "args": {
+        "min": 70,
+        "scale": 100
+      },
+      "hardness": "hard",
+      "quote": "국내외 4년제 정규대학에서 2학년 이상 수료(예정)하고 평점평균 70점 이상을 취득한 자",
+      "note": ""
+    },
+    {
+      "predicate": "exam_type_not_in",
+      "args": {
+        "types": [
+          "written_exam"
+        ]
+      },
+      "hardness": "hard",
+      "quote": "필답고사 100%.",
+      "note": ""
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "성적증명서 1부",
+          "재학(수료)증명서 1부",
+          "편입학 원서 1부",
+          "자기소개서 1부",
+          "수학과 지원동기 기술서 1부"
+        ]
+      },
+      "hardness": "hard",
+      "quote": "성적증명서 1부, 재학(수료)증명서 1부, 편입학 원서 1부, 자기소개서 1부, 수학과 지원동기 기술서 1부",
+      "note": ""
+    }
+  ],
+  "schema_errors": [],
+  "usage": {
+    "input_tokens": 2207,
+    "output_tokens": 965,
+    "usd": 0.014064
+  }
+}

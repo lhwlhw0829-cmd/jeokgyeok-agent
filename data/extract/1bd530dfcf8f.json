@@ -1,0 +1,58 @@
+{
+  "posting_id": "SC-YU-2027",
+  "content_hash": "1bd530dfcf8fa511949e1e618fc257b3e5f531b26e48936d8f88ad8a387f8c2e",
+  "model": "claude-sonnet-5",
+  "extractor_version": "extract-v1",
+  "created_at": "2026-12-08T00:11:15.363398+00:00",
+  "candidates": [
+    {
+      "predicate": "gpa_min",
+      "args": {
+        "min": 3.5,
+        "scale": 4.5
+      },
+      "hardness": "hard",
+      "quote": "직전 학기 평점평균 3.5/4.5 이상인 재학생",
+      "note": ""
+    },
+    {
+      "predicate": "enrollment_in",
+      "args": {
+        "allowed": [
+          "재학생"
+        ]
+      },
+      "hardness": "hard",
+      "quote": "직전 학기 평점평균 3.5/4.5 이상인 재학생",
+      "note": ""
+    },
+    {
+      "predicate": "income_bracket_max",
+      "args": {
+        "max_bracket": 5
+      },
+      "hardness": "hard",
+      "quote": "한국장학재단 소득구분 5구간 이하",
+      "note": ""
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "장학금 신청서",
+          "성적증명서",
+          "소득구분 확인서"
+        ]
+      },
+      "hardness": "hard",
+      "quote": "제출서류: 장학금 신청서, 성적증명서, 소득구분 확인서",
+      "note": ""
+    }
+  ],
+  "schema_errors": [],
+  "usage": {
+    "input_tokens": 2008,
+    "output_tokens": 387,
+    "usd": 0.007886
+  }
+}

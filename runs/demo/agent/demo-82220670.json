@@ -1,0 +1,48 @@
+{
+  "thread_id": "demo-82220670",
+  "message": "[E12] R4 후속: 사용자가 월 소득인정액을 답변 → 재판정\n공고: HS-LH-2027 · 2027년 상반기 LH 청년 매입임대주택 입주자 모집공고\n마감: 2027-01-16T08:00:00+00:00\n현재 판정: eligible (hash d912d557fba906ee)\n이 건에 대해 원문을 확인하고 판정을 재확인한 뒤, 결정 브리프와 준비물·일정 초안을 만들고 일정 초안 첫 번째를 캘린더에 넣자고 제안해라. 승인 없이는 실행되지 않는다는 것을 기억한다.",
+  "final_text": "## 요약\n\n- **공고**: HS-LH-2027, 2027년 상반기 LH 청년 매입임대주택 입주자 모집공고 (마감 2027-01-16)\n- **재판정 결과**: eligible (해시 d912d557fba906ee, 변동 없음). 월 소득인정액 2,380,000원이 공고 기준 \"1인 가구 기준 월평균소득 3,864,000원 이하\"를 충족하여 소득 요건(r05)을 포함한 6개 요건 전부 true.\n- **지역/연령/무주택/소득/서류** 요건 모두 원문과 대조해 확인했고 미달·불명 항목 없음.\n- **브리프 생성**: `/workspace/projects/jeokgyeok-agent/runs/demo/briefs/HS-LH-2027.md` — 제출서류 4종(신청서, 개인정보동의서, 소득증빙서류, 주민등록등본), 일정 초안 포함.\n- **캘린더 제안**: 일정 초안 첫 번째(\"서류 준비: 신청서\", 2027-01-12 20:00~20:45)를 제안했음. **승인 대기 상태**이며, 승인 전까지는 실행되지 않음.\n- 제출(submit_application), 추가 일정은 승인 결과를 본 뒤 별도로 진행 예정.",
+  "interrupts": [
+    {
+      "tool": "propose_calendar_block",
+      "args": {
+        "posting_id": "HS-LH-2027",
+        "block_index": 0
+      }
+    }
+  ],
+  "usage": {
+    "tool_calls": [
+      {
+        "name": "list_notifications",
+        "ms": 0,
+        "output": "[{\"posting_id\": \"HS-LH-2027\", \"title\": \"2027년 상반기 LH 청년 매입임대주택 입주자 모집공고\", \"category\": \"housing\", \"deadline\": \"2027-01-16T08:00:00+00:00\", \"status\": \"eligible\", \"decision_hash\": \"d912d557fba906ee\"}]"
+      },
+      {
+        "name": "read_posting",
+        "ms": 0,
+        "output": "{\"posting_id\": \"HS-LH-2027\", \"title\": \"2027년 상반기 LH 청년 매입임대주택 입주자 모집공고\", \"source_url\": \"https://apply.lh.or.kr/sample/2027-youth\", \"deadline\": \"2027-01-16T08:00:00+00:00\", \"region\": \"서울\", \"content_hash\": \"7491814bfaacf7f5456cd0e3563343893e5981d875cd14fd311387cd0b73052e\", \"text\": \"2027년 상반기 LH 청년 매입임"
+      },
+      {
+        "name": "check_eligibility",
+        "ms": 0,
+        "output": "{\"posting_id\": \"HS-LH-2027\", \"status\": \"eligible\", \"decision_hash\": \"d912d557fba906ee\", \"failed\": [], \"unknown\": [], \"warnings\": [], \"question\": null, \"requirements\": [{\"requirement_id\": \"HS-LH-2027#r01\", \"predicate\": \"region_in\", \"result\": \"true\", \"reason\": \"지역 '서울' ∈ ['서울 강남권역', '경기 남부권역']\"}, {\"re"
+      },
+      {
+        "name": "draft_brief",
+        "ms": 149,
+        "output": "{\"brief_path\": \"/workspace/projects/jeokgyeok-agent/runs/demo/briefs/HS-LH-2027.md\", \"status\": \"eligible\", \"items\": [{\"what\": \"서류 준비: 신청서\", \"due\": \"2027-01-13\", \"effort_min\": 20, \"blocking\": true, \"docs\": [\"신청서\"]}, {\"what\": \"서류 준비: 개인정보동의서\", \"due\": \"2027-01-13\", \"effort_min\": 20, \"blocking\": true, \""
+      },
+      {
+        "name": "propose_calendar_block",
+        "ms": 28,
+        "output": "{\"scheduled\": {\"what\": \"서류 준비: 신청서\", \"start\": \"2027-01-12T20:00:00+09:00\", \"end\": \"2027-01-12T20:45:00+09:00\", \"title\": \"[적격] 2027년 상반기 LH 청년 매입임대주택 입주자 모 · 서류 준비: 신청서\"}, \"file\": \"/workspace/projects/jeokgyeok-agent/runs/demo/outbox/calendar/HS-LH-2027-0.json\"}"
+      }
+    ],
+    "model_calls": 0,
+    "input_tokens": 37157,
+    "output_tokens": 857,
+    "usd": 0.082884
+  },
+  "pending": false
+}

@@ -1,0 +1,13 @@
+{
+  "note": "프로필 A(편입 목표, 제외 전형 english_only, 학점 4.05/4.5, TOEIC 735, 소득 4구간, 만 22세, 세대주 아님) 기준 기대 판정.",
+  "TR-EWHA-2027": "eligible",
+  "TR-KONKUK-2027": "eligible",
+  "TR-SOGANG-2027": "ineligible",
+  "TR-DANKOOK-2027": "undetermined",
+  "HS-LH-2027": "undetermined",
+  "HS-SH-2027": "ineligible",
+  "CT-DACON-2026": "eligible",
+  "CT-PUBLICDATA-2027": "eligible",
+  "CT-AI-VOUCHER-2027": "eligible",
+  "SC-YU-2027": "eligible"
+}

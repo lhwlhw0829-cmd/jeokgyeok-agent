@@ -1,0 +1,105 @@
+{
+  "run_id": "testkst",
+  "profile": "a",
+  "profile_version": "9fedd1abb93c35ea",
+  "events": 1,
+  "notified": 1,
+  "silent": 0,
+  "silent_reasons": {},
+  "statuses": {
+    "eligible": 1
+  },
+  "pending_approvals": [],
+  "results": [
+    {
+      "event_id": "E01",
+      "at": "2026-12-08T09:10:00+09:00",
+      "kind": "posting_received",
+      "posting_id": "CT-PUBLICDATA-2027",
+      "status": "eligible",
+      "notified": true,
+      "transition": "eligible",
+      "reason": "새로 자격을 통과했다",
+      "decision_hash": "ed55c5b18f10f8d0",
+      "question": null,
+      "agent": {
+        "thread_id": "testkst-90981763",
+        "final_text": "**요약**\n\n- 판정: CT-PUBLICDATA-2027(2027 공공데이터·AI 활용 아이디어 공모전)은 원문 재확인 결과 \"만 19세 이상 대한민국 국민, 개인 또는 3인 이하 팀\" 요건과 제출서류 요건 모두 충족 가능하여 eligible 유지(hash ed55c5b18f10f8d0, 변동 없음).\n- 결정 브리프 작성: 준비 서류(아이디어 기획서, 데이터 활용 계획서, 참가 서약서)와 일정 초안(기획서 초안 1/3, 서류 준비 1/5, 최종 점검 1/6, 제출 1/8) 포함.\n- 제안 및 승인 대기: 캘린더 일정 첫 번째 블록(\"서류 준비: 아이디어 기획서\", 2027-01-04 20:00~20:45)을 제안했고, 지원서 제출도 제안했다. 두 건 모두 사람 승인 전까지는 실행되지 않는다.\n- 다른 공고는 이번 알림 목록에 없어 언급하지 않는다.",
+        "interrupts": [
+          {
+            "tool": "propose_calendar_block",
+            "args": {
+              "posting_id": "CT-PUBLICDATA-2027",
+              "block_index": 0
+            }
+          },
+          {
+            "tool": "submit_application",
+            "args": {
+              "posting_id": "CT-PUBLICDATA-2027"
+            }
+          }
+        ],
+        "usage": {
+          "tool_calls": [
+            {
+              "name": "list_notifications",
+              "ms": 1,
+              "output": "[{\"posting_id\": \"CT-PUBLICDATA-2027\", \"title\": \"2027 공공데이터·AI 활용 아이디어 공모전\", \"category\": \"contest\", \"deadline\": \"2027-01-08T09:00:00+00:00\", \"status\": \"eligible\", \"decision_hash\": \"ed55c5b18f10f8d0\"}]"
+            },
+            {
+              "name": "read_posting",
+              "ms": 0,
+              "output": "{\"posting_id\": \"CT-PUBLICDATA-2027\", \"title\": \"2027 공공데이터·AI 활용 아이디어 공모전\", \"source_url\": \"https://www.data.go.kr/sample/contest-2027\", \"deadline\": \"2027-01-08T09:00:00+00:00\", \"region\": \"온라인\", \"content_hash\": \"27315859aad873eafe5ccea395ae46451a361a2d6c39e4677614a524af42181e\", \"text\": \"2027 공공데이터·AI "
+            },
+            {
+              "name": "check_eligibility",
+              "ms": 0,
+              "output": "{\"posting_id\": \"CT-PUBLICDATA-2027\", \"status\": \"eligible\", \"decision_hash\": \"ed55c5b18f10f8d0\", \"failed\": [], \"unknown\": [], \"warnings\": [], \"question\": null, \"requirements\": [{\"requirement_id\": \"CT-PUBLICDATA-2027#r01\", \"predicate\": \"age_min\", \"result\": \"true\", \"reason\": \"만 22세 >= 하한 만 19세\"}, {\"req"
+            },
+            {
+              "name": "read_span",
+              "ms": 0,
+              "output": "{\"requirement_id\": \"CT-PUBLICDATA-2027#r01\", \"predicate\": \"age_min\", \"args\": {\"min\": 19}, \"hardness\": \"hard\", \"quote\": \"참가 자격: 만 19세 이상 대한민국 국민, 개인 또는 3인 이하 팀\", \"offsets\": [63, 101], \"context\": \"2027 공공데이터·AI 활용 아이디어 공모전\\n\\n1. 주제: 공공데이터를 활용한 행정 서비스 개선 아이디어\\n2. 참가 자격: 만 19세 이상 대한민국 국민, 개인 또는 3인 이하 팀\\"
+            },
+            {
+              "name": "read_span",
+              "ms": 0,
+              "output": "{\"requirement_id\": \"CT-PUBLICDATA-2027#r02\", \"predicate\": \"docs_required\", \"args\": {\"docs\": [\"아이디어 기획서\", \"데이터 활용 계획서\", \"참가 서약서\"]}, \"hardness\": \"soft\", \"quote\": \"제출물: 아이디어 기획서 A4 5장 이내, 데이터 활용 계획서, 참가 서약서\", \"offsets\": [105, 147], \"context\": \"2027 공공데이터·AI 활용 아이디어 공모전\\n\\n1. 주제: 공공데이터를 활용한 행정 서비스 개선 아이"
+            },
+            {
+              "name": "draft_brief",
+              "ms": 56,
+              "output": "{\"brief_path\": \"/workspace/projects/jeokgyeok-agent/runs/testkst/briefs/CT-PUBLICDATA-2027.md\", \"status\": \"eligible\", \"items\": [{\"what\": \"서류 준비: 아이디어 기획서\", \"due\": \"2027-01-05\", \"effort_min\": 20, \"blocking\": true, \"docs\": [\"아이디어 기획서\"]}, {\"what\": \"서류 준비: 데이터 활용 계획서\", \"due\": \"2027-01-05\", \"effort_min\":"
+            },
+            {
+              "name": "propose_calendar_block",
+              "ms": 66,
+              "output": "{\"scheduled\": {\"what\": \"서류 준비: 아이디어 기획서\", \"start\": \"2027-01-04T20:00:00+09:00\", \"end\": \"2027-01-04T20:45:00+09:00\", \"title\": \"[적격] 2027 공공데이터·AI 활용 아이디어 공모전 · 서류 준비: 아이디어 기획서\"}, \"file\": \"/workspace/projects/jeokgyeok-agent/runs/testkst/outbox/calendar/CT-PUBLICDATA-2027-0.json\"}"
+            },
+            {
+              "name": "submit_application",
+              "ms": 74,
+              "output": "{\"submitted\": true, \"file\": \"/workspace/projects/jeokgyeok-agent/runs/testkst/outbox/submissions/CT-PUBLICDATA-2027.json\", \"posting_id\": \"CT-PUBLICDATA-2027\"}"
+            }
+          ],
+          "model_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "usd": 0.0
+        },
+        "pending": false
+      },
+      "diff": null,
+      "files": [
+        "agent/testkst-90981763.json",
+        "audit.jsonl",
+        "briefs/CT-PUBLICDATA-2027.md",
+        "ledger.json",
+        "outbox/calendar/CT-PUBLICDATA-2027-0.json",
+        "outbox/submissions/CT-PUBLICDATA-2027.json",
+        "plans/CT-PUBLICDATA-2027.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{"event_id": "E01", "at": "2026-12-08T09:10:00+09:00", "kind": "posting_received", "posting_id": "CT-PUBLICDATA-2027", "approval": "approve", "note": "R1: 신규 통과 → 브리프·서류 목록·일정 초안, 캘린더 승인"}
+{"event_id": "E02", "at": "2026-12-08T09:12:00+09:00", "kind": "posting_received", "posting_id": "TR-SOGANG-2027", "note": "제외 전형(영어 100%) → 판정 ineligible, 알림 없음"}
+{"event_id": "E03", "at": "2026-12-08T09:14:00+09:00", "kind": "posting_received", "posting_id": "TR-DANKOOK-2027", "note": "TOEIC 750 요건 미달 → ineligible, 알림 없음"}
+{"event_id": "E04", "at": "2026-12-08T09:16:00+09:00", "kind": "posting_received", "posting_id": "HS-LH-2027", "note": "R4: 소득 기준이 원 단위 → 판정 불가, 질문 1건"}
+{"event_id": "E05", "at": "2026-12-08T09:18:00+09:00", "kind": "posting_received", "posting_id": "HS-SH-2027", "note": "세대주 요건 미충족 → ineligible, 알림 없음"}
+{"event_id": "E06", "at": "2026-12-08T09:20:00+09:00", "kind": "posting_received", "posting_id": "CT-DACON-2026", "note": "R2: 이미 제출한 공고 재도착 → 침묵, 장부만"}
+{"event_id": "E07", "at": "2026-12-08T09:22:00+09:00", "kind": "posting_received", "posting_id": "CT-AI-VOUCHER-2027", "approval": "reject", "note": "R3: 통과했으나 지원서 제출 승인을 사용자가 거절 → 7일 쿨다운"}
+{"event_id": "E08", "at": "2026-12-08T09:24:00+09:00", "kind": "posting_received", "posting_id": "SC-YU-2027", "note": "통과 → 두 번째 알림, 서류 목록만"}
+{"event_id": "E09", "at": "2026-12-08T09:26:00+09:00", "kind": "posting_received", "posting_id": "TR-EWHA-2027", "note": "평점 70/100 요건을 4.5 만점에서 환산해 통과"}
+{"event_id": "E10", "at": "2026-12-08T09:28:00+09:00", "kind": "posting_received", "posting_id": "TR-KONKUK-2027", "note": "통과"}
+{"event_id": "E11", "at": "2026-12-11T09:05:00+09:00", "kind": "posting_revised", "posting_id": "TR-EWHA-2027", "revision": "data/revisions/TR-EWHA-2027.json", "note": "R5: 접수 연장 + 서류 추가 → 변경점만 알림"}
+{"event_id": "E12", "at": "2026-12-11T09:10:00+09:00", "kind": "user_answer", "posting_id": "HS-LH-2027", "constraint_key": "income_recognized_krw", "value": 2380000, "note": "R4 후속: 사용자가 월 소득인정액을 답변 → 재판정"}
+{"event_id": "E13", "at": "2026-12-09T09:00:00+09:00", "kind": "posting_received", "posting_id": "TR-SOGANG-2027", "note": "같은 공고 재수집 → decision_hash 동일 → 알림 없음"}

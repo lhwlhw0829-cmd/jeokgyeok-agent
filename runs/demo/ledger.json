@@ -1,0 +1,317 @@
+{
+  "saved_at": "2026-12-08T00:36:23.341041+00:00",
+  "entries": {
+    "CT-DACON-2026": {
+      "posting_id": "CT-DACON-2026",
+      "state": "submitted",
+      "decision_hash": "7fb1dff1f2406817",
+      "status": "eligible",
+      "content_hash": null,
+      "notified_keys": [],
+      "reject_until": null,
+      "rejected": false,
+      "rejected_blocks": [],
+      "submitted": true,
+      "resolved": false,
+      "history": [
+        {
+          "at": "2026-12-03T14:20:00+09:00",
+          "event": "submitted",
+          "note": "기획서 제출 완료(데모 초기 상태)"
+        },
+        {
+          "at": "2026-12-08T09:20:00+09:00",
+          "event": "transition",
+          "from": "submitted",
+          "to": "submitted",
+          "notify": false,
+          "kind": "silent",
+          "reason": "이미 제출을 마친 건이다",
+          "decision_hash": "7fb1dff1f2406817"
+        }
+      ]
+    },
+    "CT-PUBLICDATA-2027": {
+      "posting_id": "CT-PUBLICDATA-2027",
+      "state": "submitted",
+      "decision_hash": "2397a7db7380e5c3",
+      "status": "eligible",
+      "content_hash": null,
+      "notified_keys": [
+        "CT-PUBLICDATA-2027:2397a7db7380e5c3:open"
+      ],
+      "reject_until": null,
+      "rejected": false,
+      "rejected_blocks": [],
+      "submitted": true,
+      "resolved": false,
+      "history": [
+        {
+          "at": "2026-12-08T09:10:00+09:00",
+          "event": "transition",
+          "from": "discovered",
+          "to": "eligible",
+          "notify": true,
+          "kind": "eligible",
+          "reason": "새로 자격을 통과했다",
+          "decision_hash": "2397a7db7380e5c3"
+        },
+        {
+          "at": "2026-12-08T09:10:00+09:00",
+          "event": "submitted",
+          "note": "에이전트 제안, 사용자 승인"
+        }
+      ]
+    },
+    "TR-SOGANG-2027": {
+      "posting_id": "TR-SOGANG-2027",
+      "state": "ineligible",
+      "decision_hash": "b4339cb8e2b21298",
+      "status": "ineligible",
+      "content_hash": null,
+      "notified_keys": [],
+      "reject_until": null,
+      "rejected": false,
+      "rejected_blocks": [],
+      "submitted": false,
+      "resolved": false,
+      "history": [
+        {
+          "at": "2026-12-08T09:12:00+09:00",
+          "event": "transition",
+          "from": "discovered",
+          "to": "ineligible",
+          "notify": false,
+          "kind": "silent",
+          "reason": "hard 요건 위반으로 자격 미달",
+          "decision_hash": "ff53d075d4888236"
+        },
+        {
+          "at": "2026-12-09T09:00:00+09:00",
+          "event": "transition",
+          "from": "ineligible",
+          "to": "ineligible",
+          "notify": false,
+          "kind": "silent",
+          "reason": "hard 요건 위반으로 자격 미달",
+          "decision_hash": "b4339cb8e2b21298"
+        }
+      ]
+    },
+    "TR-DANKOOK-2027": {
+      "posting_id": "TR-DANKOOK-2027",
+      "state": "undetermined",
+      "decision_hash": "ff3e4d9319039a8b",
+      "status": "undetermined",
+      "content_hash": null,
+      "notified_keys": [
+        "TR-DANKOOK-2027:ff3e4d9319039a8b:open"
+      ],
+      "reject_until": null,
+      "rejected": false,
+      "rejected_blocks": [],
+      "submitted": false,
+      "resolved": false,
+      "history": [
+        {
+          "at": "2026-12-08T09:14:00+09:00",
+          "event": "transition",
+          "from": "discovered",
+          "to": "undetermined",
+          "notify": true,
+          "kind": "undetermined",
+          "reason": "판정에 필요한 값이 프로필에 없다",
+          "decision_hash": "ff3e4d9319039a8b"
+        }
+      ]
+    },
+    "HS-LH-2027": {
+      "posting_id": "HS-LH-2027",
+      "state": "eligible",
+      "decision_hash": "d912d557fba906ee",
+      "status": "eligible",
+      "content_hash": null,
+      "notified_keys": [
+        "HS-LH-2027:e396b88d3ad43a29:open",
+        "HS-LH-2027:d912d557fba906ee:open"
+      ],
+      "reject_until": null,
+      "rejected": false,
+      "rejected_blocks": [],
+      "submitted": false,
+      "resolved": false,
+      "history": [
+        {
+          "at": "2026-12-08T09:16:00+09:00",
+          "event": "transition",
+          "from": "discovered",
+          "to": "undetermined",
+          "notify": true,
+          "kind": "undetermined",
+          "reason": "판정에 필요한 값이 프로필에 없다",
+          "decision_hash": "e396b88d3ad43a29"
+        },
+        {
+          "at": "2026-12-11T09:10:00+09:00",
+          "event": "transition",
+          "from": "undetermined",
+          "to": "eligible",
+          "notify": true,
+          "kind": "eligible",
+          "reason": "새로 자격을 통과했다",
+          "decision_hash": "d912d557fba906ee"
+        }
+      ]
+    },
+    "HS-SH-2027": {
+      "posting_id": "HS-SH-2027",
+      "state": "ineligible",
+      "decision_hash": "daa93dc23410585d",
+      "status": "ineligible",
+      "content_hash": null,
+      "notified_keys": [],
+      "reject_until": null,
+      "rejected": false,
+      "rejected_blocks": [],
+      "submitted": false,
+      "resolved": false,
+      "history": [
+        {
+          "at": "2026-12-08T09:18:00+09:00",
+          "event": "transition",
+          "from": "discovered",
+          "to": "ineligible",
+          "notify": false,
+          "kind": "silent",
+          "reason": "hard 요건 위반으로 자격 미달",
+          "decision_hash": "daa93dc23410585d"
+        }
+      ]
+    },
+    "CT-AI-VOUCHER-2027": {
+      "posting_id": "CT-AI-VOUCHER-2027",
+      "state": "rejected",
+      "decision_hash": "c64b8de5ad93c46f",
+      "status": "eligible",
+      "content_hash": null,
+      "notified_keys": [
+        "CT-AI-VOUCHER-2027:c64b8de5ad93c46f:open"
+      ],
+      "reject_until": "2026-12-15T09:22:00+09:00",
+      "rejected": true,
+      "rejected_blocks": [],
+      "submitted": false,
+      "resolved": false,
+      "history": [
+        {
+          "at": "2026-12-08T09:22:00+09:00",
+          "event": "transition",
+          "from": "discovered",
+          "to": "eligible",
+          "notify": true,
+          "kind": "eligible",
+          "reason": "새로 자격을 통과했다",
+          "decision_hash": "c64b8de5ad93c46f"
+        },
+        {
+          "at": "2026-12-08T09:22:00+09:00",
+          "event": "rejected_by_user",
+          "reason": "이번 실행에서는 진행하지 않는다.",
+          "cooldown_until": "2026-12-15T09:22:00+09:00"
+        }
+      ]
+    },
+    "SC-YU-2027": {
+      "posting_id": "SC-YU-2027",
+      "state": "eligible",
+      "decision_hash": "3d31fa7d7d626264",
+      "status": "eligible",
+      "content_hash": null,
+      "notified_keys": [
+        "SC-YU-2027:3d31fa7d7d626264:open"
+      ],
+      "reject_until": null,
+      "rejected": false,
+      "rejected_blocks": [],
+      "submitted": false,
+      "resolved": false,
+      "history": [
+        {
+          "at": "2026-12-08T09:24:00+09:00",
+          "event": "transition",
+          "from": "discovered",
+          "to": "eligible",
+          "notify": true,
+          "kind": "eligible",
+          "reason": "새로 자격을 통과했다",
+          "decision_hash": "3d31fa7d7d626264"
+        }
+      ]
+    },
+    "TR-EWHA-2027": {
+      "posting_id": "TR-EWHA-2027",
+      "state": "eligible",
+      "decision_hash": "0f7a96b31f8a8fde",
+      "status": "eligible",
+      "content_hash": null,
+      "notified_keys": [
+        "TR-EWHA-2027:dc8964b83b681ec8:open",
+        "TR-EWHA-2027:0f7a96b31f8a8fde:revision:eadf379e"
+      ],
+      "reject_until": null,
+      "rejected": false,
+      "rejected_blocks": [],
+      "submitted": false,
+      "resolved": false,
+      "history": [
+        {
+          "at": "2026-12-08T09:26:00+09:00",
+          "event": "transition",
+          "from": "discovered",
+          "to": "eligible",
+          "notify": true,
+          "kind": "eligible",
+          "reason": "새로 자격을 통과했다",
+          "decision_hash": "dc8964b83b681ec8"
+        },
+        {
+          "at": "2026-12-11T09:05:00+09:00",
+          "event": "transition",
+          "from": "eligible",
+          "to": "eligible",
+          "notify": true,
+          "kind": "revision",
+          "reason": "공고 정정 · title 2027학년도 이화여자대학교 일반편입학 모집요강(요약) → 2027학년도 이화여자대학교 일반편입학 모집요강(요약, 접수 연장) ; deadline 2027-01-06 09:00:00+00:00 → 2027-01-13 09:00:00+00:00 ; 추가: 2027학년도 이화여자대학교 일반편입학 모집요강(요약, 접수 연장) ; 추가: 성적증명서 1부, 재학(수료)증명서 1부, 편입학 원서 1부, 자기소개서 1부, 수학과 지원동기 기술서 1부",
+          "decision_hash": "0f7a96b31f8a8fde"
+        }
+      ]
+    },
+    "TR-KONKUK-2027": {
+      "posting_id": "TR-KONKUK-2027",
+      "state": "eligible",
+      "decision_hash": "073729948de2f611",
+      "status": "eligible",
+      "content_hash": null,
+      "notified_keys": [
+        "TR-KONKUK-2027:073729948de2f611:open"
+      ],
+      "reject_until": null,
+      "rejected": false,
+      "rejected_blocks": [],
+      "submitted": false,
+      "resolved": false,
+      "history": [
+        {
+          "at": "2026-12-08T09:28:00+09:00",
+          "event": "transition",
+          "from": "discovered",
+          "to": "eligible",
+          "notify": true,
+          "kind": "eligible",
+          "reason": "새로 자격을 통과했다",
+          "decision_hash": "073729948de2f611"
+        }
+      ]
+    }
+  }
+}

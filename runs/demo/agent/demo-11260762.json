@@ -1,0 +1,35 @@
+{
+  "thread_id": "demo-11260762",
+  "message": "[E04] R4: 소득 기준이 원 단위 → 판정 불가, 질문 1건\n공고: HS-LH-2027 · 2027년 상반기 LH 청년 매입임대주택 입주자 모집공고\n마감: 2027-01-16T08:00:00+00:00\n현재 판정: undetermined (hash e396b88d3ad43a29)\n이 건은 판정 보류다. 원문 인용과 요건을 확인하고, 판정을 바꾸려면 필요한 값 하나를 질문으로 정리해라. 브리프나 일정은 만들지 않는다.",
+  "final_text": "## 요약\n\n- **공고**: HS-LH-2027(2027년 상반기 LH 청년 매입임대주택), 마감 2027-01-16T08:00:00+00:00\n- **판정**: undetermined (hash e396b88d3ad43a29). 지역·무주택·연령(만 22세, 19~39세)·제출서류 요건은 모두 true로 확인됨. 유일한 미확정 항목은 소득 기준.\n- **원문 인용**: \"소득 기준: 1인 가구 기준 월평균소득 3,864,000원 이하\" (요건 HS-LH-2027#r05)\n- **판정 불가 사유**: 프로필에 월 소득인정액 값이 없어 3,864,000원 이하 여부를 대조할 수 없음.\n- **질문 1건**: 본인의 1인 가구 기준 월평균소득(세전, 원 단위)이 얼마인지 알려주면 이 값과 3,864,000원을 비교해 소득 기준 충족 여부를 확정하겠습니다.\n- 판정이 미확정이므로 브리프 작성, 일정 제안, 지원서 제출 등 후속 조치는 하지 않았음.",
+  "interrupts": [],
+  "usage": {
+    "tool_calls": [
+      {
+        "name": "list_notifications",
+        "ms": 0,
+        "output": "[{\"posting_id\": \"HS-LH-2027\", \"title\": \"2027년 상반기 LH 청년 매입임대주택 입주자 모집공고\", \"category\": \"housing\", \"deadline\": \"2027-01-16T08:00:00+00:00\", \"status\": \"undetermined\", \"decision_hash\": \"e396b88d3ad43a29\"}]"
+      },
+      {
+        "name": "read_posting",
+        "ms": 0,
+        "output": "{\"posting_id\": \"HS-LH-2027\", \"title\": \"2027년 상반기 LH 청년 매입임대주택 입주자 모집공고\", \"source_url\": \"https://apply.lh.or.kr/sample/2027-youth\", \"deadline\": \"2027-01-16T08:00:00+00:00\", \"region\": \"서울\", \"content_hash\": \"7491814bfaacf7f5456cd0e3563343893e5981d875cd14fd311387cd0b73052e\", \"text\": \"2027년 상반기 LH 청년 매입임"
+      },
+      {
+        "name": "check_eligibility",
+        "ms": 0,
+        "output": "{\"posting_id\": \"HS-LH-2027\", \"status\": \"undetermined\", \"decision_hash\": \"e396b88d3ad43a29\", \"failed\": [], \"unknown\": [{\"requirement_id\": \"HS-LH-2027#r05\", \"predicate\": \"income_threshold_krw\", \"missing\": \"공고는 '1인 가구 기준 월평균소득' 금액 기준인데 프로필에 월 소득인정액이 없다\", \"quote\": \"소득 기준: 1인 가구 기준 월평균소득 3,864,000원 이하\"}]"
+      },
+      {
+        "name": "read_span",
+        "ms": 0,
+        "output": "{\"requirement_id\": \"HS-LH-2027#r05\", \"predicate\": \"income_threshold_krw\", \"args\": {\"max_krw\": 3864000, \"basis\": \"1인 가구 기준 월평균소득\"}, \"hardness\": \"hard\", \"quote\": \"소득 기준: 1인 가구 기준 월평균소득 3,864,000원 이하\", \"offsets\": [104, 139], \"context\": \"2027년 상반기 LH 청년 매입임대주택 입주자 모집공고\\n\\n1. 공급 지역: 서울 강남권역, 경기 남부권역\\n2. "
+      }
+    ],
+    "model_calls": 0,
+    "input_tokens": 28705,
+    "output_tokens": 665,
+    "usd": 0.06406
+  },
+  "pending": false
+}

@@ -1,0 +1,238 @@
+{
+  "run_id": "demo",
+  "profile": "a",
+  "profile_version": "df3cb988c7ff93dd",
+  "events": 4,
+  "notified": 3,
+  "silent": 1,
+  "silent_reasons": {
+    "hard 요건 위반으로 자격 미달": 1
+  },
+  "statuses": {
+    "eligible": 1,
+    "ineligible": 1,
+    "undetermined": 2
+  },
+  "pending_approvals": [],
+  "results": [
+    {
+      "event_id": "E01",
+      "at": "2026-12-08T09:10:00+09:00",
+      "kind": "posting_received",
+      "posting_id": "CT-PUBLICDATA-2027",
+      "status": "eligible",
+      "notified": true,
+      "transition": "eligible",
+      "reason": "새로 자격을 통과했다",
+      "decision_hash": "2397a7db7380e5c3",
+      "question": null,
+      "agent": {
+        "thread_id": "demo-59563147",
+        "final_text": "## 요약\n\n- **판정**: CT-PUBLICDATA-2027(2027 공공데이터·AI 활용 아이디어 공모전) — 참가자격 \"만 19세 이상 대한민국 국민\"(연령 요건 true), 제출서류 요건 모두 확인되어 **eligible** 판정(hash 2397a7db7380e5c3) 재확인 완료.\n- **브리프 작성**: `/workspace/projects/jeokgyeok-agent/runs/demo/briefs/CT-PUBLICDATA-2027.md`에 결정 브리프 생성. 필요 서류는 아이디어 기획서, 데이터 활용 계획서, 참가 서약서 3건이며 마감은 2027-01-08.\n- **캘린더 제안**: 일정 초안 중 첫 번째(\"서류 준비: 아이디어 기획서\", 2027-01-04 20:00~20:45)를 캘린더 등록 제안함. 승인 대기 상태.\n- **지원서 제출 제안**: 제출 액션을 올려 승인 절차에 넣음. 승인 대기 상태.\n- 두 건 모두 사람의 승인이 있어야 실제로 실행되며, 거절 시 동일 제안은 다시 하지 않음.",
+        "interrupts": [
+          {
+            "tool": "propose_calendar_block",
+            "args": {
+              "posting_id": "CT-PUBLICDATA-2027",
+              "block_index": 0
+            }
+          },
+          {
+            "tool": "submit_application",
+            "args": {
+              "posting_id": "CT-PUBLICDATA-2027"
+            }
+          }
+        ],
+        "usage": {
+          "tool_calls": [
+            {
+              "name": "list_notifications",
+              "ms": 0,
+              "output": "[{\"posting_id\": \"CT-PUBLICDATA-2027\", \"title\": \"2027 공공데이터·AI 활용 아이디어 공모전\", \"category\": \"contest\", \"deadline\": \"2027-01-08T09:00:00+00:00\", \"status\": \"eligible\", \"decision_hash\": \"2397a7db7380e5c3\"}]"
+            },
+            {
+              "name": "read_posting",
+              "ms": 0,
+              "output": "{\"posting_id\": \"CT-PUBLICDATA-2027\", \"title\": \"2027 공공데이터·AI 활용 아이디어 공모전\", \"source_url\": \"https://www.data.go.kr/sample/contest-2027\", \"deadline\": \"2027-01-08T09:00:00+00:00\", \"region\": \"온라인\", \"content_hash\": \"27315859aad873eafe5ccea395ae46451a361a2d6c39e4677614a524af42181e\", \"text\": \"2027 공공데이터·AI "
+            },
+            {
+              "name": "check_eligibility",
+              "ms": 0,
+              "output": "{\"posting_id\": \"CT-PUBLICDATA-2027\", \"status\": \"eligible\", \"decision_hash\": \"2397a7db7380e5c3\", \"failed\": [], \"unknown\": [], \"warnings\": [], \"question\": null, \"requirements\": [{\"requirement_id\": \"CT-PUBLICDATA-2027#r01\", \"predicate\": \"age_min\", \"result\": \"true\", \"reason\": \"만 22세 >= 하한 만 19세\"}, {\"req"
+            },
+            {
+              "name": "draft_brief",
+              "ms": 67,
+              "output": "{\"brief_path\": \"/workspace/projects/jeokgyeok-agent/runs/demo/briefs/CT-PUBLICDATA-2027.md\", \"status\": \"eligible\", \"items\": [{\"what\": \"서류 준비: 아이디어 기획서\", \"due\": \"2027-01-05\", \"effort_min\": 20, \"blocking\": true, \"docs\": [\"아이디어 기획서\"]}, {\"what\": \"서류 준비: 데이터 활용 계획서\", \"due\": \"2027-01-05\", \"effort_min\": 20"
+            },
+            {
+              "name": "propose_calendar_block",
+              "ms": 69,
+              "output": "{\"scheduled\": {\"what\": \"서류 준비: 아이디어 기획서\", \"start\": \"2027-01-04T20:00:00+09:00\", \"end\": \"2027-01-04T20:45:00+09:00\", \"title\": \"[적격] 2027 공공데이터·AI 활용 아이디어 공모전 · 서류 준비: 아이디어 기획서\"}, \"file\": \"/workspace/projects/jeokgyeok-agent/runs/demo/outbox/calendar/CT-PUBLICDATA-2027-0.json\"}"
+            },
+            {
+              "name": "submit_application",
+              "ms": 80,
+              "output": "{\"submitted\": true, \"file\": \"/workspace/projects/jeokgyeok-agent/runs/demo/outbox/submissions/CT-PUBLICDATA-2027.json\", \"posting_id\": \"CT-PUBLICDATA-2027\"}"
+            }
+          ],
+          "model_calls": 0,
+          "input_tokens": 43597,
+          "output_tokens": 891,
+          "usd": 0.096104
+        },
+        "pending": false
+      },
+      "diff": null,
+      "files": [
+        "agent/demo-59563147.json",
+        "audit.jsonl",
+        "briefs/CT-PUBLICDATA-2027.md",
+        "ledger.json",
+        "outbox/calendar/CT-PUBLICDATA-2027-0.json",
+        "outbox/submissions/CT-PUBLICDATA-2027.json",
+        "plans/CT-PUBLICDATA-2027.json",
+        "state.sqlite",
+        "state.sqlite-shm",
+        "state.sqlite-wal"
+      ]
+    },
+    {
+      "event_id": "E02",
+      "at": "2026-12-08T09:12:00+09:00",
+      "kind": "posting_received",
+      "posting_id": "TR-SOGANG-2027",
+      "status": "ineligible",
+      "notified": false,
+      "transition": "silent",
+      "reason": "hard 요건 위반으로 자격 미달",
+      "decision_hash": "ff53d075d4888236",
+      "question": null,
+      "agent": null,
+      "diff": null,
+      "files": []
+    },
+    {
+      "event_id": "E03",
+      "at": "2026-12-08T09:14:00+09:00",
+      "kind": "posting_received",
+      "posting_id": "TR-DANKOOK-2027",
+      "status": "undetermined",
+      "notified": true,
+      "transition": "undetermined",
+      "reason": "판정에 필요한 값이 프로필에 없다",
+      "decision_hash": "ff3e4d9319039a8b",
+      "question": "TOEIC 750.0점 이상 요건입니다. 보유 점수나 환산 기준을 알려 주세요. (선택지 중 확인되지 않은 항목이 있다: TOEIC 745점 < 기준 750.0점 / TEPS 점수가 없다(보유: TOEIC 745). 시험 간 환산표가 공고에 없다)",
+      "agent": {
+        "thread_id": "demo-55477105",
+        "final_text": "## 요약\n\n- 공고: TR-DANKOOK-2027 (2027학년도 단국대학교 일반편입학 모집요강, 죽전)\n- 판정 결과: undetermined (hash ff3e4d9319039a8b). 학년·학점·전형·서류 요건(r01, r02, r05, r06)은 모두 충족(true)으로 확인됨.\n- 보류 사유: 어학 요건 \"TOEIC 750점 이상 또는 TEPS 300점 이상\"(원문 인용) 중 보유 점수는 TOEIC 745점으로 기준에 미달하고, TEPS 점수는 보유하지 않아 다른 경로로도 판정할 수 없음.\n- 브리프와 일정 제안은 만들지 않음 (원칙에 따라 undetermined 상태에서는 작성하지 않음).\n- 승인 대기 사항 없음.\n\n**판정을 바꾸기 위해 필요한 값 1가지**: TEPS 점수(300점 이상 여부)를 보유하고 있는지, 보유하고 있다면 그 점수가 얼마인지 알려주시기 바랍니다. (TOEIC 745점은 750점 기준에 미달이 확정적이므로, TEPS 점수로만 충족 가능 여부를 다시 판정할 수 있음.)",
+        "interrupts": [],
+        "usage": {
+          "tool_calls": [
+            {
+              "name": "list_notifications",
+              "ms": 0,
+              "output": "[{\"posting_id\": \"TR-DANKOOK-2027\", \"title\": \"2027학년도 단국대학교 일반편입학 모집요강(죽전)\", \"category\": \"transfer\", \"deadline\": \"2027-01-09T09:00:00+00:00\", \"status\": \"undetermined\", \"decision_hash\": \"ff3e4d9319039a8b\"}]"
+            },
+            {
+              "name": "read_posting",
+              "ms": 0,
+              "output": "{\"posting_id\": \"TR-DANKOOK-2027\", \"title\": \"2027학년도 단국대학교 일반편입학 모집요강(죽전)\", \"source_url\": \"https://ipsi.dankook.ac.kr/sample/2027-transfer\", \"deadline\": \"2027-01-09T09:00:00+00:00\", \"region\": \"경기\", \"content_hash\": \"8f6d938a169c1f9f9fd72121e64f25bce481258738dc9fc22f1e527c4513f37d\", \"text\": \"2027학년도 단국"
+            },
+            {
+              "name": "check_eligibility",
+              "ms": 0,
+              "output": "{\"posting_id\": \"TR-DANKOOK-2027\", \"status\": \"undetermined\", \"decision_hash\": \"ff3e4d9319039a8b\", \"failed\": [], \"unknown\": [{\"requirement_id\": \"TR-DANKOOK-2027#r03\", \"predicate\": \"english_test_min\", \"missing\": \"선택지 중 확인되지 않은 항목이 있다: TOEIC 745점 < 기준 750.0점 / TEPS 점수가 없다(보유: TOEIC 745). 시험 간 환산표가 공고에 없"
+            },
+            {
+              "name": "read_span",
+              "ms": 0,
+              "output": "{\"requirement_id\": \"TR-DANKOOK-2027#r03\", \"predicate\": \"english_test_min\", \"args\": {\"test\": \"TOEIC\", \"min\": 750.0}, \"hardness\": \"hard\", \"quote\": \"TOEIC 750점 이상 또는 TEPS 300점 이상\", \"offsets\": [115, 144], \"context\": \"2027학년도 단국대학교 일반편입학 모집요강(죽전)\\n\\n1. 모집단위: 통계데이터사이언스학과 3학년\\n2. 지원 자격: 4년제 대학에서 2학년 이상 수료한"
+            }
+          ],
+          "model_calls": 0,
+          "input_tokens": 29002,
+          "output_tokens": 749,
+          "usd": 0.065494
+        },
+        "pending": false
+      },
+      "diff": null,
+      "files": [
+        "agent/demo-55477105.json",
+        "agent/demo-59563147.json",
+        "audit.jsonl",
+        "briefs/CT-PUBLICDATA-2027.md",
+        "ledger.json",
+        "outbox/calendar/CT-PUBLICDATA-2027-0.json",
+        "outbox/submissions/CT-PUBLICDATA-2027.json",
+        "plans/CT-PUBLICDATA-2027.json",
+        "state.sqlite",
+        "state.sqlite-shm",
+        "state.sqlite-wal"
+      ]
+    },
+    {
+      "event_id": "E04",
+      "at": "2026-12-08T09:16:00+09:00",
+      "kind": "posting_received",
+      "posting_id": "HS-LH-2027",
+      "status": "undetermined",
+      "notified": true,
+      "transition": "undetermined",
+      "reason": "판정에 필요한 값이 프로필에 없다",
+      "decision_hash": "e396b88d3ad43a29",
+      "question": "1인 가구 기준 월평균소득 기준 3864000원 이하 요건입니다. 월 소득인정액을 알려 주시면 환산해 판정을 마칩니다. (공고는 '1인 가구 기준 월평균소득' 금액 기준인데 프로필에 월 소득인정액이 없다)",
+      "agent": {
+        "thread_id": "demo-11260762",
+        "final_text": "## 요약\n\n- **공고**: HS-LH-2027(2027년 상반기 LH 청년 매입임대주택), 마감 2027-01-16T08:00:00+00:00\n- **판정**: undetermined (hash e396b88d3ad43a29). 지역·무주택·연령(만 22세, 19~39세)·제출서류 요건은 모두 true로 확인됨. 유일한 미확정 항목은 소득 기준.\n- **원문 인용**: \"소득 기준: 1인 가구 기준 월평균소득 3,864,000원 이하\" (요건 HS-LH-2027#r05)\n- **판정 불가 사유**: 프로필에 월 소득인정액 값이 없어 3,864,000원 이하 여부를 대조할 수 없음.\n- **질문 1건**: 본인의 1인 가구 기준 월평균소득(세전, 원 단위)이 얼마인지 알려주면 이 값과 3,864,000원을 비교해 소득 기준 충족 여부를 확정하겠습니다.\n- 판정이 미확정이므로 브리프 작성, 일정 제안, 지원서 제출 등 후속 조치는 하지 않았음.",
+        "interrupts": [],
+        "usage": {
+          "tool_calls": [
+            {
+              "name": "list_notifications",
+              "ms": 0,
+              "output": "[{\"posting_id\": \"HS-LH-2027\", \"title\": \"2027년 상반기 LH 청년 매입임대주택 입주자 모집공고\", \"category\": \"housing\", \"deadline\": \"2027-01-16T08:00:00+00:00\", \"status\": \"undetermined\", \"decision_hash\": \"e396b88d3ad43a29\"}]"
+            },
+            {
+              "name": "read_posting",
+              "ms": 0,
+              "output": "{\"posting_id\": \"HS-LH-2027\", \"title\": \"2027년 상반기 LH 청년 매입임대주택 입주자 모집공고\", \"source_url\": \"https://apply.lh.or.kr/sample/2027-youth\", \"deadline\": \"2027-01-16T08:00:00+00:00\", \"region\": \"서울\", \"content_hash\": \"7491814bfaacf7f5456cd0e3563343893e5981d875cd14fd311387cd0b73052e\", \"text\": \"2027년 상반기 LH 청년 매입임"
+            },
+            {
+              "name": "check_eligibility",
+              "ms": 0,
+              "output": "{\"posting_id\": \"HS-LH-2027\", \"status\": \"undetermined\", \"decision_hash\": \"e396b88d3ad43a29\", \"failed\": [], \"unknown\": [{\"requirement_id\": \"HS-LH-2027#r05\", \"predicate\": \"income_threshold_krw\", \"missing\": \"공고는 '1인 가구 기준 월평균소득' 금액 기준인데 프로필에 월 소득인정액이 없다\", \"quote\": \"소득 기준: 1인 가구 기준 월평균소득 3,864,000원 이하\"}]"
+            },
+            {
+              "name": "read_span",
+              "ms": 0,
+              "output": "{\"requirement_id\": \"HS-LH-2027#r05\", \"predicate\": \"income_threshold_krw\", \"args\": {\"max_krw\": 3864000, \"basis\": \"1인 가구 기준 월평균소득\"}, \"hardness\": \"hard\", \"quote\": \"소득 기준: 1인 가구 기준 월평균소득 3,864,000원 이하\", \"offsets\": [104, 139], \"context\": \"2027년 상반기 LH 청년 매입임대주택 입주자 모집공고\\n\\n1. 공급 지역: 서울 강남권역, 경기 남부권역\\n2. "
+            }
+          ],
+          "model_calls": 0,
+          "input_tokens": 28705,
+          "output_tokens": 665,
+          "usd": 0.06406
+        },
+        "pending": false
+      },
+      "diff": null,
+      "files": [
+        "agent/demo-11260762.json",
+        "agent/demo-55477105.json",
+        "agent/demo-59563147.json",
+        "audit.jsonl",
+        "briefs/CT-PUBLICDATA-2027.md",
+        "ledger.json",
+        "outbox/calendar/CT-PUBLICDATA-2027-0.json",
+        "outbox/submissions/CT-PUBLICDATA-2027.json",
+        "plans/CT-PUBLICDATA-2027.json",
+        "state.sqlite",
+        "state.sqlite-shm",
+        "state.sqlite-wal"
+      ]
+    }
+  ]
+}

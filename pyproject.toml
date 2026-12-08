@@ -1,0 +1,25 @@
+[project]
+name = "jeokgyeok"
+version = "0.1.0"
+description = "적격 — 자격 판정 우선 기회 탐색 에이전트"
+requires-python = ">=3.12"
+dependencies = [
+    "deepagents>=0.7",
+    "langgraph>=1.2",
+    "langgraph-checkpoint-sqlite>=3.0",
+    "langchain>=1.5",
+    "langchain-openai>=1.8",
+    "pydantic>=2.9",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

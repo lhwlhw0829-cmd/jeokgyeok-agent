@@ -1,0 +1,567 @@
+{
+  "generated_at": "2026-12-08T09:36:50",
+  "profile": "a",
+  "E1_corpus": {
+    "n": 40,
+    "status_accuracy": 1.0,
+    "alert_precision": 1.0,
+    "alert_recall": 1.0,
+    "alert_precision_ci": [
+      0.862,
+      1.0
+    ],
+    "silence_accuracy": 1.0,
+    "silence_ci": [
+      0.806,
+      1.0
+    ],
+    "tp": 24,
+    "fp": 0,
+    "fn": 0,
+    "tn": 16
+  },
+  "E2_extraction": {
+    "n_postings": 10,
+    "gold_total": 36,
+    "recall": 0.9722,
+    "recall_ci": [
+      0.858,
+      0.995
+    ],
+    "extra": {
+      "total": 6,
+      "docs_wording": 0,
+      "gate_relevant": 6
+    },
+    "gate_relevant_recall": 1.0,
+    "invalid_args_dropped": 0,
+    "span_not_found": 0,
+    "cost_usd": 0.10831,
+    "per_posting": [
+      {
+        "posting_id": "CT-AI-VOUCHER-2027",
+        "found": 2,
+        "gold": 2,
+        "hit": 2,
+        "extra": 0,
+        "invalid_drops": 0,
+        "span_drops": 0,
+        "usd": 0.005792
+      },
+      {
+        "posting_id": "CT-DACON-2026",
+        "found": 1,
+        "gold": 2,
+        "hit": 1,
+        "extra": 0,
+        "invalid_drops": 0,
+        "span_drops": 0,
+        "usd": 0.004842
+      },
+      {
+        "posting_id": "CT-PUBLICDATA-2027",
+        "found": 2,
+        "gold": 2,
+        "hit": 2,
+        "extra": 0,
+        "invalid_drops": 0,
+        "span_drops": 0,
+        "usd": 0.00876
+      },
+      {
+        "posting_id": "HS-LH-2027",
+        "found": 6,
+        "gold": 6,
+        "hit": 6,
+        "extra": 0,
+        "invalid_drops": 0,
+        "span_drops": 0,
+        "usd": 0.012436
+      },
+      {
+        "posting_id": "HS-SH-2027",
+        "found": 7,
+        "gold": 5,
+        "hit": 5,
+        "extra": 2,
+        "invalid_drops": 0,
+        "span_drops": 0,
+        "usd": 0.025138
+      },
+      {
+        "posting_id": "SC-YU-2027",
+        "found": 4,
+        "gold": 4,
+        "hit": 4,
+        "extra": 0,
+        "invalid_drops": 0,
+        "span_drops": 0,
+        "usd": 0.007886
+      },
+      {
+        "posting_id": "TR-DANKOOK-2027",
+        "found": 6,
+        "gold": 5,
+        "hit": 5,
+        "extra": 1,
+        "invalid_drops": 0,
+        "span_drops": 0,
+        "usd": 0.012302
+      },
+      {
+        "posting_id": "TR-EWHA-2027",
+        "found": 4,
+        "gold": 3,
+        "hit": 3,
+        "extra": 1,
+        "invalid_drops": 0,
+        "span_drops": 0,
+        "usd": 0.010942
+      },
+      {
+        "posting_id": "TR-KONKUK-2027",
+        "found": 5,
+        "gold": 4,
+        "hit": 4,
+        "extra": 1,
+        "invalid_drops": 0,
+        "span_drops": 0,
+        "usd": 0.010726
+      },
+      {
+        "posting_id": "TR-SOGANG-2027",
+        "found": 4,
+        "gold": 3,
+        "hit": 3,
+        "extra": 1,
+        "invalid_drops": 0,
+        "span_drops": 0,
+        "usd": 0.009486
+      }
+    ]
+  },
+  "E3_end_to_end": {
+    "n": 10,
+    "status_accuracy": 1.0,
+    "alerts": [
+      "CT-AI-VOUCHER-2027",
+      "CT-PUBLICDATA-2027",
+      "HS-LH-2027",
+      "SC-YU-2027",
+      "TR-DANKOOK-2027",
+      "TR-EWHA-2027",
+      "TR-KONKUK-2027"
+    ],
+    "expected_alerts": [
+      "CT-AI-VOUCHER-2027",
+      "CT-PUBLICDATA-2027",
+      "HS-LH-2027",
+      "SC-YU-2027",
+      "TR-DANKOOK-2027",
+      "TR-EWHA-2027",
+      "TR-KONKUK-2027"
+    ],
+    "alert_set_matches": true
+  },
+  "E4_reproducibility": {
+    "runs": 20,
+    "mismatches": [],
+    "mismatch_count": 0
+  },
+  "E5_personalization": {
+    "baseline": [
+      "CT-AI-VOUCHER-2027",
+      "CT-PUBLICDATA-2027",
+      "HS-LH-2027",
+      "SC-YU-2027",
+      "TR-DANKOOK-2027",
+      "TR-EWHA-2027",
+      "TR-KONKUK-2027"
+    ],
+    "history_only": {
+      "added": [],
+      "removed": [
+        "CT-AI-VOUCHER-2027"
+      ],
+      "symmetric_difference": 1
+    },
+    "eligibility_only": {
+      "added": [
+        "HS-SH-2027"
+      ],
+      "removed": [],
+      "symmetric_difference": 1
+    },
+    "goal_only": {
+      "added": [],
+      "removed": [],
+      "symmetric_difference": 0
+    }
+  },
+  "details": {
+    "e1": [
+      {
+        "posting_id": "SYN-01",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-02",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-03",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달"
+      },
+      {
+        "posting_id": "SYN-04",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-05",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달"
+      },
+      {
+        "posting_id": "SYN-06",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달"
+      },
+      {
+        "posting_id": "SYN-07",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달"
+      },
+      {
+        "posting_id": "SYN-08",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-09",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-10",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달"
+      },
+      {
+        "posting_id": "SYN-11",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-12",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "마감이 3일 이내로 들어왔다"
+      },
+      {
+        "posting_id": "SYN-13",
+        "expected": "expired",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "마감이 지났다"
+      },
+      {
+        "posting_id": "SYN-14",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달"
+      },
+      {
+        "posting_id": "SYN-15",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달"
+      },
+      {
+        "posting_id": "SYN-16",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-17",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-18",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달"
+      },
+      {
+        "posting_id": "SYN-19",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-20",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-21",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달"
+      },
+      {
+        "posting_id": "SYN-22",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-23",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달"
+      },
+      {
+        "posting_id": "SYN-24",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-25",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-26",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-27",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달"
+      },
+      {
+        "posting_id": "SYN-28",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-29",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-30",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달"
+      },
+      {
+        "posting_id": "SYN-31",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "마감이 3일 이내로 들어왔다"
+      },
+      {
+        "posting_id": "SYN-32",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-33",
+        "expected": "expired",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "마감이 지났다"
+      },
+      {
+        "posting_id": "SYN-34",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달"
+      },
+      {
+        "posting_id": "SYN-35",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-36",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-37",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-38",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달"
+      },
+      {
+        "posting_id": "SYN-39",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      },
+      {
+        "posting_id": "SYN-40",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다"
+      }
+    ],
+    "e3": [
+      {
+        "posting_id": "CT-AI-VOUCHER-2027",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다",
+        "decision_hash": "c64b8de5ad93c46f"
+      },
+      {
+        "posting_id": "CT-DACON-2026",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": false,
+        "reason": "이미 제출을 마친 건이다",
+        "decision_hash": "7fb1dff1f2406817"
+      },
+      {
+        "posting_id": "CT-PUBLICDATA-2027",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다",
+        "decision_hash": "2397a7db7380e5c3"
+      },
+      {
+        "posting_id": "HS-LH-2027",
+        "expected": "undetermined",
+        "status": "undetermined",
+        "notified": true,
+        "reason": "판정에 필요한 값이 프로필에 없다",
+        "decision_hash": "e396b88d3ad43a29"
+      },
+      {
+        "posting_id": "HS-SH-2027",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달",
+        "decision_hash": "daa93dc23410585d"
+      },
+      {
+        "posting_id": "SC-YU-2027",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다",
+        "decision_hash": "3d31fa7d7d626264"
+      },
+      {
+        "posting_id": "TR-DANKOOK-2027",
+        "expected": "undetermined",
+        "status": "undetermined",
+        "notified": true,
+        "reason": "판정에 필요한 값이 프로필에 없다",
+        "decision_hash": "ff3e4d9319039a8b"
+      },
+      {
+        "posting_id": "TR-EWHA-2027",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다",
+        "decision_hash": "dc8964b83b681ec8"
+      },
+      {
+        "posting_id": "TR-KONKUK-2027",
+        "expected": "eligible",
+        "status": "eligible",
+        "notified": true,
+        "reason": "새로 자격을 통과했다",
+        "decision_hash": "073729948de2f611"
+      },
+      {
+        "posting_id": "TR-SOGANG-2027",
+        "expected": "ineligible",
+        "status": "ineligible",
+        "notified": false,
+        "reason": "hard 요건 위반으로 자격 미달",
+        "decision_hash": "ff53d075d4888236"
+      }
+    ]
+  }
+}

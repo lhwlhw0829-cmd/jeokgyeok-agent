@@ -1,0 +1,55 @@
+{
+  "saved_at": "2026-12-08T00:15:06.034364+00:00",
+  "entries": {
+    "CT-DACON-2026": {
+      "posting_id": "CT-DACON-2026",
+      "state": "submitted",
+      "decision_hash": null,
+      "status": "eligible",
+      "content_hash": null,
+      "notified_keys": [],
+      "reject_until": null,
+      "rejected": false,
+      "submitted": true,
+      "resolved": false,
+      "history": [
+        {
+          "at": "2026-12-03T14:20:00+09:00",
+          "event": "submitted",
+          "note": "기획서 제출 완료(데모 초기 상태)"
+        }
+      ]
+    },
+    "CT-PUBLICDATA-2027": {
+      "posting_id": "CT-PUBLICDATA-2027",
+      "state": "submitted",
+      "decision_hash": "ed55c5b18f10f8d0",
+      "status": "eligible",
+      "content_hash": null,
+      "notified_keys": [
+        "CT-PUBLICDATA-2027:ed55c5b18f10f8d0:open"
+      ],
+      "reject_until": null,
+      "rejected": false,
+      "submitted": true,
+      "resolved": false,
+      "history": [
+        {
+          "at": "2026-12-08T09:10:00+09:00",
+          "event": "transition",
+          "from": "discovered",
+          "to": "eligible",
+          "notify": true,
+          "kind": "eligible",
+          "reason": "새로 자격을 통과했다",
+          "decision_hash": "ed55c5b18f10f8d0"
+        },
+        {
+          "at": "2026-12-08T09:10:00+09:00",
+          "event": "submitted",
+          "note": "에이전트 제안, 사용자 승인"
+        }
+      ]
+    }
+  }
+}

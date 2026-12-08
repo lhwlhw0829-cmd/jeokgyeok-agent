@@ -1,0 +1,58 @@
+{
+  "posting_id": "TR-SOGANG-2027",
+  "content_hash": "571c066ed62af2bc7b84f84110b37f9d9039258be759c9698966617eb662288e",
+  "model": "claude-sonnet-5",
+  "extractor_version": "extract-v1",
+  "created_at": "2026-12-08T00:11:41.811292+00:00",
+  "candidates": [
+    {
+      "predicate": "exam_type_not_in",
+      "args": {
+        "types": [
+          "english_only"
+        ]
+      },
+      "hardness": "hard",
+      "quote": "전형 방법: 공인영어성적 100% 반영, TOEIC 800점 이상 또는 이에 준하는 환산 점수",
+      "note": ""
+    },
+    {
+      "predicate": "english_test_min",
+      "args": {
+        "test": "TOEIC",
+        "min": 800
+      },
+      "hardness": "hard",
+      "quote": "TOEIC 800점 이상 또는 이에 준하는 환산 점수",
+      "note": ""
+    },
+    {
+      "predicate": "academic_year_min",
+      "args": {
+        "min": 2
+      },
+      "hardness": "hard",
+      "quote": "4년제 대학에서 2학년 이상 수료한 자",
+      "note": ""
+    },
+    {
+      "predicate": "docs_required",
+      "args": {
+        "docs": [
+          "성적증명서",
+          "재학증명서",
+          "공인영어성적표"
+        ]
+      },
+      "hardness": "hard",
+      "quote": "제출서류: 성적증명서, 재학증명서, 공인영어성적표",
+      "note": ""
+    }
+  ],
+  "schema_errors": [],
+  "usage": {
+    "input_tokens": 2033,
+    "output_tokens": 542,
+    "usd": 0.009486
+  }
+}
